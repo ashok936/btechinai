@@ -40,7 +40,7 @@ permalink: /syllabus/bt101co/core-data-types/
 <div class="syllabus-section">
   <h2>3. Mapping Type (Dictionary)</h2>
   <div class="unit">
-    <p><strong>Dictionary (<code>dict</code>):</strong> An unordered collection of key-value pairs. Each key must be unique and is used to retrieve its corresponding value. Defined using curly braces <code>{}</code>.</p>
+    <p><strong>Dictionary (<code>dict</code>):</strong> A collection of key-value pairs. Since Python 3.7, dictionaries keep the order in which keys were inserted. Each key must be unique and is used to retrieve its corresponding value. Defined using curly braces <code>{}</code>.</p>
     <p><em>Example:</em> <code>{"Name": "Ashok", "RollNo": 101}</code>.</p>
   </div>
 </div>

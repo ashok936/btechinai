@@ -45,6 +45,14 @@ def increment():
 
 increment()
 print(count)  # Output: 1</code></pre>
+
+    <p><strong>Exam trap: <code>UnboundLocalError</code>.</strong> Without <code>global</code>, the line <code>count += 1</code> makes <code>count</code> local to the whole function, so Python cannot read it before assigning.</p>
+    <pre><code class="language-python">count = 0
+
+def increment():
+    count += 1   # UnboundLocalError: cannot access local variable 'count'
+
+increment()</code></pre>
   </div>
 </div>
 

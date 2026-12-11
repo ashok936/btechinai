@@ -54,6 +54,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/bitwise-operator/">3.3 Bitwise Operator</a></li>
       <li><a href="/syllabus/bt101co/compound-assignment/">3.4 Compound Assignment, Boolean, and Relational Operators</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit3_python" %}
   </div>
 
   <div class="unit">
@@ -63,6 +64,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/loop-control/">4.2 Loop Control: while loop, for loop</a></li>
       <li><a href="/syllabus/bt101co/extra-control/">4.3 Control Statements: continue, assert, pass, return</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit4_python" %}
   </div>
 
   <div class="unit">
@@ -79,19 +81,22 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/list-slicing/">5.9 List Slicing</a></li>
       <li><a href="/syllabus/bt101co/list-functions/">5.10 Python in-built functions for Lists</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit5_python" %}
   </div>
 
   <div class="unit">
     <h3>Unit 6: Tuples, Sets and Dictionaries <span class="unit-hours">[9 Hrs]</span></h3>
     <ul>
-      <li>6.1 Creating Tuples</li>
-      <li>6.2 tuple() function, In-built functions for tuples</li>
-      <li>6.3 Indexing and Slicing</li>
-      <li>6.4 Sort tuples, Traverse Tuples from a list</li>
-      <li>6.5 Zip() and Inverse Zip(*) functions</li>
-      <li>6.6 Sets, Python Set Class, Set Operations</li>
-      <li>6.7 Dictionaries: Creating, Comparing, Methods, Traversing, Nested Dictionaries</li>
+      <li><a href="/syllabus/bt101co/creating-tuples/">6.1 Creating Tuples</a></li>
+      <li><a href="/syllabus/bt101co/tuple-functions/">6.2 tuple() function, In-built functions for tuples</a></li>
+      <li><a href="/syllabus/bt101co/tuple-indexing-slicing/">6.3 Indexing and Slicing</a></li>
+      <li><a href="/syllabus/bt101co/sorting-traversing-tuples/">6.4 Sort tuples, Traverse Tuples from a list</a></li>
+      <li><a href="/syllabus/bt101co/zip-functions/">6.5 Zip() and Inverse Zip(*) functions</a></li>
+      <li><a href="/syllabus/bt101co/sets/">6.6 Sets, Python Set Class, Set Operations</a></li>
+      <li><a href="/syllabus/bt101co/dictionaries/">6.7 Dictionaries: Creating, Comparing, Methods, Traversing, Nested Dictionaries</a></li>
+      <li><a href="/syllabus/bt101co/unit6-review/">Unit 6 Review: Summary, Practice and Exam Questions</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit6_python" %}
   </div>
 
   <div class="unit">

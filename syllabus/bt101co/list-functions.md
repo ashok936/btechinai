@@ -23,7 +23,7 @@ permalink: /syllabus/bt101co/list-functions/
       <li><strong><code>min(list)</code></strong>: Returns the item with the minimum value.</li>
       <li><strong><code>sum(list)</code></strong>: Calculates the total sum of numerical elements.</li>
       <li><strong><code>sorted(list)</code></strong>: Returns a <strong>new</strong> sorted list.</li>
-      <li><strong><code>list(reversed(list))</code></strong>: Returns an iterator to access the list backward.</li>
+      <li><strong><code>reversed(list)</code></strong>: Returns an iterator that goes through the list backward; wrap it as <code>list(reversed(L))</code> to get a new reversed list.</li>
     </ul>
     <p><strong>Example:</strong></p>
     <pre><code class="language-python">scores = [85, 92, 78, 90, 88]
@@ -42,16 +42,21 @@ print(sum(scores))  # 433</code></pre>
         <tr>
           <th>Method</th>
           <th>Action</th>
-          <th>Resulting List example</th>
+          <th>Example (starting each time from <code>L = [3, 1, 2]</code>)</th>
         </tr>
       </thead>
       <tbody>
-        <tr><td><strong><code>.append(x)</code></strong></td><td>Adds <code>x</code> to the end.</td><td><code>[1, 2, 3]</code></td></tr>
-        <tr><td><strong><code>.extend(L)</code></strong></td><td>Appends all items of list <code>L</code>.</td><td>Concatenated list</td></tr>
-        <tr><td><strong><code>.insert(i, x)</code></strong></td><td>Inserts <code>x</code> at index <code>i</code>.</td><td>Shifted list</td></tr>
-        <tr><td><strong><code>.remove(x)</code></strong></td><td>Deletes the first occurrence of <code>x</code>.</td><td>Value removed</td></tr>
-        <tr><td><strong><code>.pop(i)</code></strong></td><td>Removes and <strong>returns</strong> item at <code>i</code>.</td><td>Index removed</td></tr>
-        <tr><td><strong><code>.sort()</code></strong></td><td>Sorts the list **in-place**.</td><td>Sorted original</td></tr>
+        <tr><td><strong><code>.append(x)</code></strong></td><td>Adds <code>x</code> to the end.</td><td><code>L.append(4)</code> &rarr; <code>[3, 1, 2, 4]</code></td></tr>
+        <tr><td><strong><code>.extend(L2)</code></strong></td><td>Appends every item of <code>L2</code>.</td><td><code>L.extend([5, 6])</code> &rarr; <code>[3, 1, 2, 5, 6]</code></td></tr>
+        <tr><td><strong><code>.insert(i, x)</code></strong></td><td>Inserts <code>x</code> at index <code>i</code>.</td><td><code>L.insert(0, 9)</code> &rarr; <code>[9, 3, 1, 2]</code></td></tr>
+        <tr><td><strong><code>.remove(x)</code></strong></td><td>Deletes the first occurrence of <code>x</code> (<code>ValueError</code> if absent).</td><td><code>L.remove(1)</code> &rarr; <code>[3, 2]</code></td></tr>
+        <tr><td><strong><code>.pop(i)</code></strong></td><td>Removes and <strong>returns</strong> the item at <code>i</code> (last item if <code>i</code> is omitted).</td><td><code>L.pop()</code> returns <code>2</code>; <code>L</code> &rarr; <code>[3, 1]</code></td></tr>
+        <tr><td><strong><code>.sort()</code></strong></td><td>Sorts the list <strong>in place</strong>; returns <code>None</code>.</td><td><code>L.sort()</code> &rarr; <code>[1, 2, 3]</code></td></tr>
+        <tr><td><strong><code>.reverse()</code></strong></td><td>Reverses the list in place.</td><td><code>L.reverse()</code> &rarr; <code>[2, 1, 3]</code></td></tr>
+        <tr><td><strong><code>.count(x)</code></strong></td><td>Returns how many times <code>x</code> appears.</td><td><code>L.count(1)</code> &rarr; <code>1</code></td></tr>
+        <tr><td><strong><code>.index(x)</code></strong></td><td>Returns the position of the first <code>x</code>.</td><td><code>L.index(2)</code> &rarr; <code>2</code></td></tr>
+        <tr><td><strong><code>.copy()</code></strong></td><td>Returns a shallow copy.</td><td><code>L2 = L.copy()</code></td></tr>
+        <tr><td><strong><code>.clear()</code></strong></td><td>Removes every item.</td><td><code>L.clear()</code> &rarr; <code>[]</code></td></tr>
       </tbody>
     </table>
   </div>
@@ -90,7 +95,7 @@ print(f"Occurrences: {count}") # Output: 3</code></pre>
       </li>
       <li><strong>Trap 3: Assignment vs Copying</strong>
         <p><code>list_b = list_a</code> points to the <strong>same</strong> object.<br>
-        <code>list_b = list_a[:]</code> creates a <strong>True Copy</strong>.</p>
+        <code>list_b = list_a[:]</code> (or <code>list_a.copy()</code>) creates a <strong>separate copy</strong>. It is a <em>shallow</em> copy: nested lists inside are still shared.</p>
       </li>
     </ul>
   </div>
@@ -132,7 +137,7 @@ print(f"Occurrences: {count}") # Output: 3</code></pre>
       <a href="/syllabus/bt101co/list-slicing/">← Previous: 5.9 List Slicing</a>
     </div>
     <div class="next-topic">
-       <a href="/syllabus/bt101co/">Next: Back to Syllabus →</a>
+       <a href="/syllabus/bt101co/creating-tuples/">Next: 6.1 Creating Tuples →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

@@ -51,7 +51,7 @@ permalink: /syllabus/bt101co/character-set/
     <p>These are often "invisible" but are critical for the structure and readability of the code.</p>
     <ul>
       <li><strong>Blank Space:</strong> Used to separate tokens.</li>
-      <li><strong>Tabs:</strong> Used for <strong>indentation</strong> (a core requirement in Python for defining code blocks).</li>
+      <li><strong>Spaces and Tabs:</strong> Used for <strong>indentation</strong> (a core requirement in Python for defining code blocks). The standard style (PEP 8) is <strong>4 spaces</strong> per level; never mix tabs and spaces in one file, or Python raises a <code>TabError</code>.</li>
       <li><strong>Newline:</strong> Signals the end of a statement.</li>
       <li><strong>Carriage Return:</strong> Often grouped with newline handling.</li>
     </ul>

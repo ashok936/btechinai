@@ -55,6 +55,33 @@ number = matrix[1][1]    # Output: 4</code></pre>
   </div>
 </div>
 
+<div class="syllabus-section">
+  <h2>Changing an Element</h2>
+  <div class="unit">
+    <p>Lists are mutable, so an index can also be used on the left of <code>=</code> to replace an item.</p>
+    <pre><code class="language-python">fruits = ["Apple", "Banana", "Cherry", "Date"]
+fruits[1] = "Mango"
+fruits[-1] = "Kiwi"
+print(fruits)   # ['Apple', 'Mango', 'Cherry', 'Kiwi']</code></pre>
+  </div>
+</div>
+
+<div class="syllabus-section">
+  <h2>Checking and Looping Through Elements</h2>
+  <div class="unit">
+    <pre><code class="language-python">print("Cherry" in fruits)      # True   membership test
+
+for f in fruits:                # by item
+    print(f)
+
+for i in range(len(fruits)):    # by index
+    print(i, fruits[i])
+
+for i, f in enumerate(fruits):  # index and item together
+    print(i, f)</code></pre>
+  </div>
+</div>
+
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">

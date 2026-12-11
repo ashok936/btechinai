@@ -34,6 +34,32 @@ print(result) # Output: 28</code></pre>
 </div>
 
 <div class="syllabus-section">
+  <h2>Full Precedence Table</h2>
+  <div class="unit">
+    <p>Python's complete order, highest first. Operators in the same row have equal precedence.</p>
+    <table class="exam-table">
+      <thead><tr><th>Level</th><th>Operators</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><code>( )</code></td><td>Parentheses</td></tr>
+        <tr><td>2</td><td><code>**</code></td><td>Exponentiation (right to left)</td></tr>
+        <tr><td>3</td><td><code>+x</code>, <code>-x</code>, <code>~x</code></td><td>Unary plus, minus, bitwise NOT</td></tr>
+        <tr><td>4</td><td><code>*</code>, <code>/</code>, <code>//</code>, <code>%</code></td><td>Multiplicative</td></tr>
+        <tr><td>5</td><td><code>+</code>, <code>-</code></td><td>Additive</td></tr>
+        <tr><td>6</td><td><code>&lt;&lt;</code>, <code>&gt;&gt;</code></td><td>Bit shifts</td></tr>
+        <tr><td>7</td><td><code>&amp;</code></td><td>Bitwise AND</td></tr>
+        <tr><td>8</td><td><code>^</code></td><td>Bitwise XOR</td></tr>
+        <tr><td>9</td><td><code>|</code></td><td>Bitwise OR</td></tr>
+        <tr><td>10</td><td><code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>, <code>in</code>, <code>not in</code>, <code>is</code>, <code>is not</code></td><td>Comparisons</td></tr>
+        <tr><td>11</td><td><code>not</code></td><td>Logical NOT</td></tr>
+        <tr><td>12</td><td><code>and</code></td><td>Logical AND</td></tr>
+        <tr><td>13</td><td><code>or</code></td><td>Logical OR</td></tr>
+      </tbody>
+    </table>
+    <p>Memory aid: <strong>P</strong>arentheses, <strong>E</strong>xponent, <strong>U</strong>nary, <strong>M</strong>ultiply/<strong>D</strong>ivide, <strong>A</strong>dd/<strong>S</strong>ubtract, then bitwise, then comparisons, then <code>not</code>, <code>and</code>, <code>or</code>.</p>
+  </div>
+</div>
+
+<div class="syllabus-section">
   <h2>2. Understanding Associativity</h2>
   <div class="unit">
     <p>What happens when two operators have the same level of priority? This is where <strong>associativity</strong> comes in. It determines whether the expression is evaluated from left to right or right to left.</p>
@@ -46,6 +72,20 @@ print(result) # Output: 28</code></pre>
         <br>Example: <code>2 ** 3 ** 2</code> &rarr; <code>2 ** (3 ** 2)</code> &rarr; <code>2 ** 9</code> &rarr; <code>512</code>
       </li>
     </ul>
+  </div>
+</div>
+
+<div class="syllabus-section">
+  <h2>3. Exam "Traps"</h2>
+  <div class="unit">
+    <pre><code class="language-python">print(-2 ** 2)          # -4   ** binds tighter than unary minus: -(2 ** 2)
+print((-2) ** 2)        # 4
+print(2 + 3 * 4 ** 2)   # 50   4**2 = 16, 3*16 = 48, 2+48 = 50
+print(17 // 5 * 2)      # 6    left to right: (17 // 5) * 2 = 3 * 2
+print(10 - 4 - 3)       # 3    left to right: (10 - 4) - 3
+print(5 > 3 and 2 > 4)  # False  comparisons first, then and
+print(not 5 == 5)       # False  == first, then not</code></pre>
+    <p>When in doubt, add parentheses. They cost nothing and make the intention clear.</p>
   </div>
 </div>
 

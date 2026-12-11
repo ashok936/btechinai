@@ -57,10 +57,10 @@
       "type": "simple",
       "text": "What is the result of type(3.14)?",
       "options": [
-        "<class 'int'>",
-        "<class 'float'>",
-        "<class 'double'>",
-        "<class 'num'>"
+        "&lt;class 'int'&gt;",
+        "&lt;class 'float'&gt;",
+        "&lt;class 'double'&gt;",
+        "&lt;class 'num'&gt;"
       ],
       "correct_option": 1,
       "hint": "Think of floating point numbers.",
@@ -86,7 +86,7 @@
         "==",
         ":=",
         "=",
-        "->"
+        "-&gt;"
       ],
       "correct_option": 2,
       "hint": "A single character used to 'set' a value.",
@@ -138,7 +138,7 @@
         "HelloWorld",
         "Hello World",
         "Hello, World",
-        "Hello\nWorld"
+        "Hello<br>World"
       ],
       "correct_option": 1,
       "hint": "The default separator is a space.",
@@ -159,7 +159,7 @@
     },
     {
       "type": "simple",
-      "text": "Which punctuator is used to end a statement or start a block of code in Python?",
+      "text": "Which punctuator ends an if, for or while header and starts an indented block?",
       "options": [
         ";",
         ":",
@@ -168,7 +168,7 @@
       ],
       "correct_option": 1,
       "hint": "Used at the end of 'if', 'for', and 'def' lines.",
-      "reasoning": "The colon (:) is used to indicate the start of an indented code block."
+      "reasoning": "The colon (:) marks the start of an indented block. A statement normally ends at the end of the line."
     },
     {
       "type": "simple",
@@ -239,14 +239,14 @@
       "type": "simple",
       "text": "What is the output of print(type(True))?",
       "options": [
-        "<class 'bool'>",
-        "<class 'boolean'>",
+        "&lt;class 'bool'&gt;",
+        "&lt;class 'boolean'&gt;",
         "True",
         "bool"
       ],
       "correct_option": 0,
       "hint": "Python uses the keyword 'bool'.",
-      "reasoning": "The boolean type is officially represented as <class 'bool'>."
+      "reasoning": "The boolean type is officially represented as &lt;class 'bool'&gt;."
     },
     {
       "type": "simple",
@@ -462,7 +462,7 @@
       "options": [
         "A B:!",
         "A:B!",
-        "A:B\n!",
+        "A:B<br>!",
         "Error"
       ],
       "correct_option": 1,
@@ -512,14 +512,14 @@
       "type": "difficult",
       "text": "Which of the following is a 'Punctuator' (Delimiter) in Python?",
       "options": [
-        "=",
+        "and",
         "+",
         "**",
         "]"
       ],
       "correct_option": 3,
       "hint": "It bounds or separates other tokens.",
-      "reasoning": "Brackets, braces, parentheses, and commas are delimiters. =, +, and ** are operators."
+      "reasoning": "] is a delimiter (punctuator). and is a keyword; + and ** are operators."
     }
   ]
 }

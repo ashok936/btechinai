@@ -96,10 +96,10 @@
       "type": "simple",
       "text": "How do you start a while loop?",
       "options": [
-        "while x > y {",
-        "while (x > y)",
-        "while x > y:",
-        "while x > y then"
+        "while x &gt; y {",
+        "while (x &gt; y)",
+        "while x &gt; y:",
+        "while x &gt; y then"
       ],
       "correct_option": 2,
       "hint": "Requires a specific punctuation mark.",
@@ -189,7 +189,7 @@
       "options": [
         "==",
         "===",
-        "=>",
+        "=&gt;",
         "="
       ],
       "correct_option": 3,
@@ -369,10 +369,10 @@
       "type": "moderate",
       "text": "What is the result of type([1, 2, 3])?",
       "options": [
-        "<class 'list'>",
-        "<class 'tuple'>",
-        "<class 'array'>",
-        "<class 'set'>"
+        "&lt;class 'list'&gt;",
+        "&lt;class 'tuple'&gt;",
+        "&lt;class 'array'&gt;",
+        "&lt;class 'set'&gt;"
       ],
       "correct_option": 0,
       "hint": "Bracket type matters.",
@@ -419,68 +419,68 @@
     },
     {
       "type": "difficult",
-      "text": "What is the time complexity of searching an item in a set?",
+      "text": "What file extension does Python use for compiled bytecode?",
       "options": [
-        "O(1) average",
-        "O(n)",
-        "O(log n)",
-        "O(n^2)"
-      ],
-      "correct_option": 0,
-      "hint": "Sets use hash tables.",
-      "reasoning": "Sets use hashing, giving them expected O(1) time complexity for lookups."
-    },
-    {
-      "type": "difficult",
-      "text": "What does a generator function return instead of typical values?",
-      "options": [
-        "A list",
-        "An iterator object",
-        "A tuple",
-        "A dictionary"
+        ".exe",
+        ".pyc",
+        ".class",
+        ".obj"
       ],
       "correct_option": 1,
-      "hint": "It yields values lazily.",
-      "reasoning": "Generators use the 'yield' keyword to return a lazy iterator object."
+      "hint": "Created in __pycache__.",
+      "reasoning": "Python compiles source to bytecode stored in .pyc files, which the Python Virtual Machine runs."
     },
     {
       "type": "difficult",
-      "text": "Which of the following creates a deep copy of a list?",
+      "text": "Which program actually runs Python bytecode?",
       "options": [
-        "list2 = list1",
-        "list2 = list1[:]",
-        "import copy; list2 = copy.deepcopy(list1)",
-        "list2 = list1.copy()"
+        "The CPU directly",
+        "The Python Virtual Machine (PVM)",
+        "The Java Virtual Machine",
+        "The operating system kernel"
       ],
-      "correct_option": 2,
-      "hint": "What if the list contains nested lists?",
-      "reasoning": "Standard copying just copies references of nested objects. deepcopy creates new independent objects at all levels."
+      "correct_option": 1,
+      "hint": "Python's own virtual machine.",
+      "reasoning": "Source code is compiled to bytecode, which the PVM interprets."
     },
     {
       "type": "difficult",
-      "text": "What is a decorator in Python?",
+      "text": "Which Python 3 change broke compatibility with Python 2?",
       "options": [
-        "A UI styling tool",
-        "A class attribute",
-        "A function that modifies another function",
-        "A syntax for loops"
+        "print became a function",
+        "Indentation became optional",
+        "Lists became immutable",
+        "def was renamed"
       ],
-      "correct_option": 2,
-      "hint": "They 'decorate' a function.",
-      "reasoning": "Decorators are higher-order functions that take a function, extend its behavior, and return it."
+      "correct_option": 0,
+      "hint": "print \"hi\" no longer works.",
+      "reasoning": "Python 3.0 (2008) made print a function, made strings Unicode by default and changed 3/2 to 1.5."
     },
     {
       "type": "difficult",
-      "text": "What does 'self' refer to in a class method?",
+      "text": "Which PEP is 'The Zen of Python'?",
       "options": [
-        "The class itself",
-        "A built-in keyword",
-        "The instance calling the method",
-        "The superclass"
+        "PEP 8",
+        "PEP 20",
+        "PEP 257",
+        "PEP 484"
       ],
-      "correct_option": 2,
-      "hint": "It represents the object context.",
-      "reasoning": "The 'self' parameter represents the specific object instance that the method is acting upon."
+      "correct_option": 1,
+      "hint": "Written by Tim Peters.",
+      "reasoning": "PEP 20 lists Python's guiding principles; PEP 8 is the style guide. Type import this to see it."
+    },
+    {
+      "type": "difficult",
+      "text": "Compared with C, why is Python usually slower but faster to develop in?",
+      "options": [
+        "It is compiled to machine code",
+        "It is interpreted and dynamically typed",
+        "It has no standard library",
+        "It requires manual memory management"
+      ],
+      "correct_option": 1,
+      "hint": "Think about what happens at runtime.",
+      "reasoning": "Interpretation and dynamic typing add runtime work but remove compile steps, type declarations and manual memory management."
     },
     {
       "type": "difficult",

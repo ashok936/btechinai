@@ -52,8 +52,8 @@ greet() </code></pre>
       <li><strong>Arguments</strong>: The actual values passed to the function when it is called.</li>
     </ul>
     <pre><code class="language-python">def add_numbers(a, b): # a and b are parameters
-    sum = a + b
-    print(f"The sum is: {sum}")
+    total = a + b
+    print(f"The sum is: {total}")
 
 add_numbers(10, 20)    # 10 and 20 are arguments</code></pre>
   </div>

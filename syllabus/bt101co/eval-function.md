@@ -42,7 +42,7 @@ print(type(data))
 </div>
 
 <div class="syllabus-section">
-  <h2>4. Advanced eval() Examples</h2>
+  <h2>3. Advanced eval() Examples</h2>
   <div class="unit">
     <p><strong>Example: Dynamic Math Formula Solver</strong></p>
     <p>The <code>eval()</code> function is perfect when you want the user to provide a full mathematical expression rather than just a single number.</p>

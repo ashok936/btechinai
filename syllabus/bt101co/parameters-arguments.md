@@ -89,7 +89,7 @@ show_profile(Name="Ashok", Age=25, City="Lalitpur")</code></pre>
     <p>Python uses <strong>Pass by Object Reference</strong> to handle data internally:</p>
     <ol>
       <li><strong>Mutable Objects (e.g., List, Dict):</strong> If you modify it inside the function, the change <strong>will</strong> reflect outside the function.</li>
-      <li><strong>Immutable Objects (e.g., Integer, String):</strong> The function cannot change the original value; it creates a local copy if modified.</li>
+      <li><strong>Immutable Objects (e.g., Integer, String):</strong> The function cannot change the original object. Assigning a new value inside the function (e.g. <code>x = x + 1</code>) only rebinds the local name; the caller's variable is unchanged.</li>
     </ol>
     <p><strong>Example with a List (Mutable):</strong></p>
     <pre><code class="language-python">def add_item(my_list):
@@ -131,8 +131,8 @@ print(add(*nums)) # Equivalent to add(1, 2, 3)</code></pre>
       <tr><td><strong>Positional</strong></td><td>Order-based</td><td>For simple, few-parameter functions.</td></tr>
       <tr><td><strong>Keyword</strong></td><td>Name-based</td><td>For functions with many parameters.</td></tr>
       <tr><td><strong>Default</strong></td><td>Pre-set values</td><td>For optional settings.</td></tr>
-      <tr><td><strong><code>*args</code></strong></td><td>**Tuple**</td><td>When handling unknown number of items.</td></tr>
-      <tr><td><strong><code>**kwargs</code></strong></td><td>**Dictionary**</td><td>When handling unknown named settings.</td></tr>
+      <tr><td><strong><code>*args</code></strong></td><td><strong>Tuple</strong></td><td>When handling unknown number of items.</td></tr>
+      <tr><td><strong><code>**kwargs</code></strong></td><td><strong>Dictionary</strong></td><td>When handling unknown named settings.</td></tr>
     </tbody>
   </table>
 </div>

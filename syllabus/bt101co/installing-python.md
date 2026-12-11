@@ -68,7 +68,7 @@ permalink: /syllabus/bt101co/installing-python/
       <li><strong>Install:</strong> Download from <a href="https://code.visualstudio.com/">code.visualstudio.com</a>.</li>
       <li><strong>Python Extension:</strong> Click the Extensions icon (square blocks) and search for <strong>"Python" by Microsoft</strong>.</li>
       <li><strong>Interpreter Selection:</strong> Press <code>Ctrl+Shift+P</code>, type "Python: Select Interpreter," and pick the version you just installed.</li>
-      <li><strong>Extras:</strong> VS Code now features <strong>GitHub Copilot Native</strong>, allowing for real-time code generation and refactoring.</li>
+      <li><strong>Extras:</strong> VS Code supports <strong>GitHub Copilot</strong>, an AI assistant that suggests code as you type. Use it to learn, but make sure you can write and explain the code yourself in exams.</li>
     </ol>
   </div>
   <div class="unit">

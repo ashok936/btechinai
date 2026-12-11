@@ -88,6 +88,44 @@ attendance = 95
 # Both conditions must be met
 if gpa >= 3.5 and attendance >= 90:
     print("Eligible for scholarship")</code></pre>
+
+    <h3>Truth table</h3>
+    <table class="exam-table">
+      <thead><tr><th>A</th><th>B</th><th>A and B</th><th>A or B</th><th>not A</th></tr></thead>
+      <tbody>
+        <tr><td>True</td><td>True</td><td>True</td><td>True</td><td>False</td></tr>
+        <tr><td>True</td><td>False</td><td>False</td><td>True</td><td>False</td></tr>
+        <tr><td>False</td><td>True</td><td>False</td><td>True</td><td>True</td></tr>
+        <tr><td>False</td><td>False</td><td>False</td><td>False</td><td>True</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="syllabus-section">
+  <h2>4. More on Boolean Logic</h2>
+  <div class="unit">
+    <h3>Truthy and falsy values</h3>
+    <p>Any value can be used as a condition. These count as <strong>False</strong>: <code>False</code>, <code>None</code>, <code>0</code>, <code>0.0</code>, <code>""</code>, <code>[]</code>, <code>()</code>, <code>{}</code>, <code>set()</code>. Everything else counts as <strong>True</strong>.</p>
+    <pre><code class="language-python">print(bool(0), bool(""), bool([]))      # False False False
+print(bool(-3), bool("0"), bool([0]))   # True True True</code></pre>
+
+    <h3>Short-circuit evaluation</h3>
+    <p><code>and</code> stops at the first falsy value; <code>or</code> stops at the first truthy value. They return that <strong>operand</strong>, not necessarily <code>True</code>/<code>False</code>.</p>
+    <pre><code class="language-python">print(0 and 5)       # 0      (0 is falsy, so 'and' stops)
+print(3 and 5)       # 5
+print(0 or 5)        # 5
+print("" or "N/A")   # N/A    handy for default values
+
+x = 0
+print(x != 0 and 10 / x > 1)   # False  division never runs, so no ZeroDivisionError</code></pre>
+
+    <h3>Chained comparisons</h3>
+    <pre><code class="language-python">marks = 75
+print(60 <= marks < 80)   # True  same as 60 <= marks and marks < 80</code></pre>
+
+    <h3>Bitwise compound assignment</h3>
+    <p>The bitwise operators from 3.3 also have compound forms: <code>&amp;=</code>, <code>|=</code>, <code>^=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>. For example, <code>x &lt;&lt;= 1</code> doubles <code>x</code>.</p>
   </div>
 </div>
 

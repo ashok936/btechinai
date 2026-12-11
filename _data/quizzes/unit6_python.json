@@ -1,0 +1,525 @@
+{
+  "title": "Unit 6: Tuples, Sets and Dictionaries Practice",
+  "questions": [
+    {
+      "type": "simple",
+      "text": "Which of these creates a tuple?",
+      "options": [
+        "[1, 2, 3]",
+        "(1, 2, 3)",
+        "{1, 2, 3}",
+        "{'a': 1}"
+      ],
+      "correct_option": 1,
+      "hint": "Tuples use round brackets.",
+      "reasoning": "Tuples are written with parentheses and commas; square brackets make a list, braces a set or dict."
+    },
+    {
+      "type": "simple",
+      "text": "Which statement about tuples is true?",
+      "options": [
+        "They are mutable",
+        "They are immutable",
+        "They cannot hold duplicates",
+        "They are unordered"
+      ],
+      "correct_option": 1,
+      "hint": "Think about t[0] = 99.",
+      "reasoning": "A tuple is an ordered, immutable sequence: items cannot be added, removed or changed after creation."
+    },
+    {
+      "type": "simple",
+      "text": "What is type((5))?",
+      "options": [
+        "tuple",
+        "int",
+        "list",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "Parentheses alone don't make a tuple.",
+      "reasoning": "(5) is just the integer 5 in brackets. The comma makes a tuple: (5,)."
+    },
+    {
+      "type": "simple",
+      "text": "How do you create a tuple with a single item 5?",
+      "options": [
+        "(5)",
+        "tuple(5)",
+        "(5,)",
+        "[5]"
+      ],
+      "correct_option": 2,
+      "hint": "Look for the comma.",
+      "reasoning": "(5,) is a one-item tuple. tuple(5) fails because an int is not iterable."
+    },
+    {
+      "type": "simple",
+      "text": "How many methods does a tuple have?",
+      "options": [
+        "0",
+        "2",
+        "5",
+        "11"
+      ],
+      "correct_option": 1,
+      "hint": "Immutable objects need few methods.",
+      "reasoning": "Tuples only have count() and index(), because they cannot be changed."
+    },
+    {
+      "type": "simple",
+      "text": "What does sorted((3, 1, 2)) return?",
+      "options": [
+        "(1, 2, 3)",
+        "[1, 2, 3]",
+        "None",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "sorted() always returns the same type.",
+      "reasoning": "sorted() always returns a new list. Wrap it in tuple() if you need a tuple."
+    },
+    {
+      "type": "simple",
+      "text": "What is the output of print(tuple(\"AI\"))?",
+      "options": [
+        "('AI',)",
+        "('A', 'I')",
+        "['A', 'I']",
+        "AI"
+      ],
+      "correct_option": 1,
+      "hint": "tuple() iterates over its argument.",
+      "reasoning": "tuple() of a string makes one item per character."
+    },
+    {
+      "type": "simple",
+      "text": "What does zip() return in Python 3?",
+      "options": [
+        "A list",
+        "A tuple",
+        "A lazy zip object (iterator)",
+        "A dictionary"
+      ],
+      "correct_option": 2,
+      "hint": "You usually wrap it in list().",
+      "reasoning": "zip() returns a lazy zip object; wrap it in list() or tuple() to see the pairs."
+    },
+    {
+      "type": "simple",
+      "text": "What is the main property of a set?",
+      "options": [
+        "Ordered items",
+        "Unique items only",
+        "Indexed items",
+        "Key-value pairs"
+      ],
+      "correct_option": 1,
+      "hint": "Think of duplicates.",
+      "reasoning": "A set is an unordered collection of unique items; duplicates are kept once."
+    },
+    {
+      "type": "simple",
+      "text": "Which creates an empty set?",
+      "options": [
+        "{}",
+        "set()",
+        "[]",
+        "()"
+      ],
+      "correct_option": 1,
+      "hint": "Empty braces belong to another type.",
+      "reasoning": "{} is an empty dictionary. The only way to make an empty set is set()."
+    },
+    {
+      "type": "simple",
+      "text": "Which operator gives the union of two sets A and B?",
+      "options": [
+        "A &amp; B",
+        "A | B",
+        "A - B",
+        "A ^ B"
+      ],
+      "correct_option": 1,
+      "hint": "Think 'or'.",
+      "reasoning": "| is union (in A or B or both). &amp; is intersection, - difference, ^ symmetric difference."
+    },
+    {
+      "type": "simple",
+      "text": "Which operator gives the intersection of two sets?",
+      "options": [
+        "&amp;",
+        "|",
+        "^",
+        "+"
+      ],
+      "correct_option": 0,
+      "hint": "Think 'and'.",
+      "reasoning": "&amp; keeps items present in both sets."
+    },
+    {
+      "type": "simple",
+      "text": "Which set method removes an item without raising an error if it is missing?",
+      "options": [
+        "remove()",
+        "discard()",
+        "pop()",
+        "delete()"
+      ],
+      "correct_option": 1,
+      "hint": "One of them is forgiving.",
+      "reasoning": "discard(x) does nothing if x is absent; remove(x) raises KeyError."
+    },
+    {
+      "type": "simple",
+      "text": "Which set method adds a single item?",
+      "options": [
+        "append()",
+        "add()",
+        "insert()",
+        "extend()"
+      ],
+      "correct_option": 1,
+      "hint": "Sets have no positions to append or insert at.",
+      "reasoning": "s.add(x) adds one item; s.update(iterable) adds many."
+    },
+    {
+      "type": "simple",
+      "text": "A dictionary stores data as:",
+      "options": [
+        "Index-value pairs",
+        "Key-value pairs",
+        "Only values",
+        "Only keys"
+      ],
+      "correct_option": 1,
+      "hint": "Lookup by name, not position.",
+      "reasoning": "A dictionary maps each unique key to a value."
+    },
+    {
+      "type": "simple",
+      "text": "Which can NOT be used as a dictionary key?",
+      "options": [
+        "\"name\"",
+        "101",
+        "(1, 2)",
+        "[1, 2]"
+      ],
+      "correct_option": 3,
+      "hint": "Keys must be hashable.",
+      "reasoning": "Keys must be immutable (hashable). A list is mutable, so it raises TypeError: unhashable type: 'list'."
+    },
+    {
+      "type": "simple",
+      "text": "What does d.get(\"z\", 0) return if \"z\" is not a key in d?",
+      "options": [
+        "None",
+        "0",
+        "KeyError",
+        "\"z\""
+      ],
+      "correct_option": 1,
+      "hint": "The second argument is a default.",
+      "reasoning": "get() returns the default value instead of raising KeyError."
+    },
+    {
+      "type": "simple",
+      "text": "Which method returns (key, value) pairs of a dictionary?",
+      "options": [
+        "keys()",
+        "values()",
+        "items()",
+        "pairs()"
+      ],
+      "correct_option": 2,
+      "hint": "Used in 'for k, v in d.___()'.",
+      "reasoning": "d.items() gives a view of (key, value) tuples."
+    },
+    {
+      "type": "simple",
+      "text": "For d = {\"a\": 1}, what does \"a\" in d check?",
+      "options": [
+        "Whether 'a' is a value",
+        "Whether 'a' is a key",
+        "Whether 'a' is a key or value",
+        "It raises an error"
+      ],
+      "correct_option": 1,
+      "hint": "Membership on a dict looks at one side only.",
+      "reasoning": "The in operator on a dictionary checks keys, not values."
+    },
+    {
+      "type": "simple",
+      "text": "Which statement deletes the key \"age\" from dictionary student?",
+      "options": [
+        "student.remove(\"age\")",
+        "del student[\"age\"]",
+        "student.discard(\"age\")",
+        "student[\"age\"] = None"
+      ],
+      "correct_option": 1,
+      "hint": "A statement, not a method, in the notes.",
+      "reasoning": "del student[\"age\"] removes the pair. (student.pop(\"age\") also works.) Setting it to None keeps the key."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output?<br>t = (10, 20, 30, 40, 50)<br>print(t[1:4])",
+      "options": [
+        "(10, 20, 30)",
+        "(20, 30, 40)",
+        "(20, 30, 40, 50)",
+        "[20, 30, 40]"
+      ],
+      "correct_option": 1,
+      "hint": "Stop index is excluded.",
+      "reasoning": "Slice 1:4 takes indexes 1, 2 and 3. A tuple slice is a tuple."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output of print((1, 2) * 2)?",
+      "options": [
+        "(2, 4)",
+        "(1, 2, 1, 2)",
+        "((1, 2), (1, 2))",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "* on sequences means repetition.",
+      "reasoning": "Multiplying a tuple by an int repeats its items."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output?<br>a, *rest = (1, 2, 3, 4)<br>print(rest)",
+      "options": [
+        "(2, 3, 4)",
+        "[2, 3, 4]",
+        "2",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "Starred targets collect into a list.",
+      "reasoning": "The starred variable collects the extra items into a list, even when unpacking a tuple."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output of print(list(zip([1, 2, 3], \"ab\")))?",
+      "options": [
+        "[(1, 'a'), (2, 'b'), (3, None)]",
+        "[(1, 'a'), (2, 'b')]",
+        "[(1, 2, 3), ('a', 'b')]",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "zip stops early.",
+      "reasoning": "zip() stops at the shortest input; the extra 3 is dropped. Use itertools.zip_longest to keep it."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output?<br>pairs = [(\"a\", 1), (\"b\", 2)]<br>x, y = zip(*pairs)<br>print(y)",
+      "options": [
+        "[1, 2]",
+        "(1, 2)",
+        "('a', 'b')",
+        "[('a', 1), ('b', 2)]"
+      ],
+      "correct_option": 1,
+      "hint": "zip(*) regroups second items together.",
+      "reasoning": "zip(*pairs) unzips: the first items go to x, the second items to y, as tuples."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output of print({1, 2, 3} - {2, 3, 4})?",
+      "options": [
+        "{1}",
+        "{4}",
+        "{1, 4}",
+        "{2, 3}"
+      ],
+      "correct_option": 0,
+      "hint": "Difference: in the left set but not the right.",
+      "reasoning": "A - B keeps items in A that are not in B, so only 1."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output of print({1, 2, 3} ^ {2, 3, 4})?",
+      "options": [
+        "{2, 3}",
+        "{1, 4}",
+        "{1, 2, 3, 4}",
+        "{}"
+      ],
+      "correct_option": 1,
+      "hint": "Symmetric difference: in exactly one.",
+      "reasoning": "^ keeps items in exactly one of the sets: 1 and 4."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output of print(len(set([1, 2, 2, 3, 3, 3])))?",
+      "options": [
+        "6",
+        "3",
+        "1",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "Duplicates collapse.",
+      "reasoning": "set() removes duplicates, leaving {1, 2, 3}."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output?<br>d = {\"a\": 1}<br>d.setdefault(\"b\", 5)<br>print(d)",
+      "options": [
+        "{'a': 1}",
+        "{'a': 1, 'b': 5}",
+        "{'b': 5}",
+        "KeyError"
+      ],
+      "correct_option": 1,
+      "hint": "setdefault inserts when the key is missing.",
+      "reasoning": "Because 'b' is absent, setdefault inserts 'b': 5 and returns 5."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the output of print(dict(zip([\"x\", \"y\"], [10, 20])))?",
+      "options": [
+        "[('x', 10), ('y', 20)]",
+        "{'x': 10, 'y': 20}",
+        "{'x': 'y', 10: 20}",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "dict() accepts pairs.",
+      "reasoning": "zip makes (key, value) pairs, and dict() turns them into a dictionary."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>t = (1, [2, 3])<br>t[1].append(4)<br>print(t)",
+      "options": [
+        "Error",
+        "(1, [2, 3])",
+        "(1, [2, 3, 4])",
+        "(1, [2, 3], 4)"
+      ],
+      "correct_option": 2,
+      "hint": "The tuple holds a reference to a list.",
+      "reasoning": "The tuple can't change which objects it holds, but the list inside it is mutable."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>t = (10, 20, 30, 40, 50)<br>print(t[::-2], t[-2])",
+      "options": [
+        "(50, 30, 10) 40",
+        "(10, 30, 50) 40",
+        "(50, 40) 20",
+        "(40, 20) 40"
+      ],
+      "correct_option": 0,
+      "hint": "Step -2 walks backwards from the end.",
+      "reasoning": "t[::-2] starts at the last item and takes every second one: 50, 30, 10. t[-2] is 40."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>s = [(\"Sita\", 82), (\"Ram\", 91), (\"Gita\", 91)]<br>print(sorted(s, key=lambda x: (-x[1], x[0]))[0])",
+      "options": [
+        "('Ram', 91)",
+        "('Gita', 91)",
+        "('Sita', 82)",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "Highest marks first, then name A to Z.",
+      "reasoning": "-x[1] sorts marks descending; on the 91 tie, names sort alphabetically, so Gita comes before Ram."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>print(list(zip(*[(1, 2, 3), (4, 5, 6)])))",
+      "options": [
+        "[(1, 2, 3), (4, 5, 6)]",
+        "[(1, 4), (2, 5), (3, 6)]",
+        "[1, 2, 3, 4, 5, 6]",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "zip(*) turns rows into columns.",
+      "reasoning": "Unpacking the rows into zip() transposes the matrix."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>z = zip([1, 2], [3, 4])<br>print(list(z))<br>print(list(z))",
+      "options": [
+        "[(1, 3), (2, 4)] printed twice",
+        "[(1, 3), (2, 4)] then []",
+        "[] then []",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "A zip object is an iterator.",
+      "reasoning": "zip() is lazy and can be used only once; the second list() finds it already exhausted."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output of print({\"a\": 1, \"a\": 2})?",
+      "options": [
+        "{'a': 1}",
+        "{'a': 2}",
+        "{'a': [1, 2]}",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "Keys are unique.",
+      "reasoning": "When a key repeats while creating, the last value wins."
+    },
+    {
+      "type": "difficult",
+      "text": "Which of these raises TypeError?",
+      "options": [
+        "{1, (2, 3)}",
+        "{(1, 2): \"x\"}",
+        "{1, [2, 3]}",
+        "frozenset([1, 2])"
+      ],
+      "correct_option": 2,
+      "hint": "Set items must be hashable.",
+      "reasoning": "A list is unhashable, so it cannot be a set item. Tuples and frozensets are fine."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>a = {\"x\": 1, \"y\": 2}<br>b = {\"y\": 2, \"x\": 1}<br>print(a == b)",
+      "options": [
+        "True",
+        "False",
+        "TypeError",
+        "None"
+      ],
+      "correct_option": 0,
+      "hint": "Does order matter for ==?",
+      "reasoning": "Two dictionaries are equal when they have the same key: value pairs; order does not matter."
+    },
+    {
+      "type": "difficult",
+      "text": "What does a &lt; c do when a and c are both dictionaries?",
+      "options": [
+        "Compares their lengths",
+        "Compares their first keys",
+        "Raises TypeError",
+        "Compares their values"
+      ],
+      "correct_option": 2,
+      "hint": "Only == and != work on dicts.",
+      "reasoning": "&lt;, &gt;, &lt;= and &gt;= are not supported between dictionaries and raise TypeError."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the output?<br>d = {\"a\": 1}<br>e = d<br>e[\"b\"] = 2<br>print(len(d))",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "Error"
+      ],
+      "correct_option": 1,
+      "hint": "Assignment is not copying.",
+      "reasoning": "e = d makes both names point to the same dictionary, so d also gets 'b'. Use d.copy() for a separate one."
+    }
+  ]
+}

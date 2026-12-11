@@ -83,8 +83,8 @@ print(doubled) # Output: [2, 4, 6, 8]</code></pre>
     <p>You can use a lambda as a "key" to sort complex data structures (like tuples).</p>
     <pre><code class="language-python">students = [("Ashok", 85), ("Amit", 92), ("Suman", 78)]
 # Sort by grade (the second element in the tuple)
-students.sort(key=lambda x: x[1])
-print(students) # Output: [('Suman', 78), ('Ashok', 85), ('Amit', 92)]</code></pre>
+by_marks = sorted(students, key=lambda x: x[1])
+print(by_marks) # Output: [('Suman', 78), ('Ashok', 85), ('Amit', 92)]</code></pre>
   </div>
 </div>
 

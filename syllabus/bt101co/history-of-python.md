@@ -58,7 +58,7 @@ permalink: /syllabus/bt101co/history-of-python/
           <li>Integer division was refined (e.g., <code>3/2</code> equals <code>1.5</code> instead of <code>1</code>).</li>
         </ul>
       </li>
-      <li><strong>3.11–3.13 (2022–2024):</strong> Recent updates have focused heavily on <strong>performance</strong>, making the language significantly faster and improving error messages for better developer experience.</li>
+      <li><strong>3.11–3.14 (2022–2025):</strong> Recent updates have focused heavily on <strong>performance</strong>, making the language significantly faster and improving error messages for better developer experience.</li>
     </ul>
   </div>
 </div>

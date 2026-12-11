@@ -139,13 +139,26 @@ else:
   </div>
 </div>
 
+<div class="syllabus-section">
+  <h2>7. One-line <code>if-else</code> (Conditional Expression)</h2>
+  <div class="unit">
+    <p>For a simple choice between two values, Python has a one-line form: <code>value_if_true if condition else value_if_false</code>.</p>
+    <pre><code class="language-python">marks = 45
+result = "Pass" if marks >= 40 else "Fail"
+print(result)   # Pass
+
+n = -7
+print("Even" if n % 2 == 0 else "Odd")   # Odd</code></pre>
+  </div>
+</div>
+
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">
       <a href="/syllabus/bt101co/compound-assignment/">← Previous: 3.4 Compound Assignment, Boolean, and Relational Operators</a>
     </div>
     <div class="next-topic">
-       <a href="/syllabus/bt101co/">Next: 4.2 Loop Control →</a>
+       <a href="/syllabus/bt101co/loop-control/">Next: 4.2 Loop Control →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

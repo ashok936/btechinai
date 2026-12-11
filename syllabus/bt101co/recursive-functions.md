@@ -34,7 +34,7 @@ permalink: /syllabus/bt101co/recursive-functions/
     </ul>
     <p><strong>Implementation:</strong></p>
     <pre><code class="language-python">def factorial(n):
-    if n == 1:             # Base Case
+    if n <= 1:             # Base Case (covers 0! and 1!)
         return 1
     else:
         return n * factorial(n - 1)  # Recursive Step
