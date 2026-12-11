@@ -29,7 +29,7 @@ permalink: /syllabus/bt201co/unit3-review/
       </li>
       <li><strong>Find student names and their department names for all students in Block A.</strong>
         <details><summary><strong>Show Relational Algebra &amp; SQL</strong></summary>
-          <p><strong>RA:</strong> $\pi_{\text{name, dept\_name}}(\text{STUDENT} \bowtie \sigma_{\text{building} = \text{'Block A'}}(\text{DEPARTMENT}))$</p>
+          <div class="formula-block">$$\pi_{\text{name, dept_name}}\big(\text{STUDENT} \bowtie \sigma_{\text{building} = \text{'Block A'}}(\text{DEPARTMENT})\big)$$</div>
           <pre><code class="language-sql">SELECT s.name, d.dept_name
 FROM student s JOIN department d ON s.dept_id = d.dept_id
 WHERE d.building = 'Block A';</code></pre>
@@ -37,23 +37,26 @@ WHERE d.building = 'Block A';</code></pre>
       </li>
       <li><strong>Find roll numbers of students who have NOT enrolled in any course yet.</strong>
         <details><summary><strong>Show Relational Algebra &amp; SQL</strong></summary>
-          <p><strong>RA:</strong> $\pi_{\text{roll\_no}}(\text{STUDENT}) - \pi_{\text{roll\_no}}(\text{ENROLLS})$</p>
+          <div class="formula-block">$$\pi_{\text{roll_no}}(\text{STUDENT}) - \pi_{\text{roll_no}}(\text{ENROLLS})$$</div>
           <pre><code class="language-sql">SELECT roll_no FROM student EXCEPT SELECT roll_no FROM enrolls;</code></pre>
         </details>
       </li>
       <li><strong>Find roll numbers of students who enrolled in BOTH <code>BT201CO</code> and <code>BT202CO</code>.</strong>
         <details><summary><strong>Show Relational Algebra &amp; SQL</strong></summary>
-          <p><strong>RA:</strong> $\pi_{\text{roll\_no}}(\sigma_{\text{course\_code}=\text{'BT201CO'}}(\text{ENROLLS})) \cap \pi_{\text{roll\_no}}(\sigma_{\text{course\_code}=\text{'BT202CO'}}(\text{ENROLLS}))$</p>
+          <div class="formula-block">$$\pi_{\text{roll_no}}\big(\sigma_{\text{course_code}=\text{'BT201CO'}}(\text{ENROLLS})\big) \cap \pi_{\text{roll_no}}\big(\sigma_{\text{course_code}=\text{'BT202CO'}}(\text{ENROLLS})\big)$$</div>
         </details>
       </li>
       <li><strong>Find roll numbers of students who have enrolled in ALL 3-credit courses.</strong>
         <details><summary><strong>Show Relational Algebra &amp; SQL</strong></summary>
-          <p><strong>RA:</strong> $\pi_{\text{roll\_no, course\_code}}(\text{ENROLLS}) \div \pi_{\text{course\_code}}(\sigma_{\text{credits}=3}(\text{COURSE}))$</p>
+          <div class="formula-block">$$\pi_{\text{roll_no, course_code}}(\text{ENROLLS}) \div \pi_{\text{course_code}}\big(\sigma_{\text{credits}=3}(\text{COURSE})\big)$$</div>
         </details>
       </li>
       <li><strong>Give 5 bonus marks to every student enrolled in <code>BT201CO</code> (database modification).</strong>
         <details><summary><strong>Show Relational Algebra &amp; SQL</strong></summary>
-          <p><strong>RA:</strong> $\text{ENROLLS} \leftarrow \pi_{\text{roll\_no, course\_code, marks}+5}(\sigma_{\text{course\_code}=\text{'BT201CO'}}(\text{ENROLLS})) \cup \sigma_{\text{course\_code}\neq\text{'BT201CO'}}(\text{ENROLLS})$</p>
+          <div class="formula-block">$$\begin{aligned}
+\text{ENROLLS} \leftarrow \; &\pi_{\text{roll_no, course_code, marks}+5}\big(\sigma_{\text{course_code}=\text{'BT201CO'}}(\text{ENROLLS})\big) \\
+&\cup \; \sigma_{\text{course_code}\neq\text{'BT201CO'}}(\text{ENROLLS})
+\end{aligned}$$</div>
           <pre><code class="language-sql">UPDATE enrolls SET marks = marks + 5 WHERE course_code = 'BT201CO';</code></pre>
         </details>
       </li>
@@ -131,6 +134,9 @@ FROM student s JOIN department d ON s.dept_id = d.dept_id;</code></pre>
 {% endraw %}
 
 <style>
+.unit h3 { display: block; }
+.formula-block { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3px solid #111; border-radius: 6px; padding: 10px 14px; margin: 10px 0 12px; overflow-x: auto; }
+.formula-block mjx-container { margin: 4px 0 !important; }
 .back-link { font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--text-muted); border-bottom: 1px solid var(--border-color); padding-bottom: 4px; transition: all 0.2s ease; }
 .back-link:hover { color: var(--text-main); border-color: var(--text-main); }
 .topic-navigation { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--border-color); padding-top: 25px; }

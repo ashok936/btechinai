@@ -197,6 +197,7 @@ permalink: /syllabus/bt201co/data-models-schemas-instances/
 {% endraw %}
 
 <style>
+.unit h3 { display: block; }
 .back-link { font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--text-muted); border-bottom: 1px solid var(--border-color); padding-bottom: 4px; transition: all 0.2s ease; }
 .back-link:hover { color: var(--text-main); border-color: var(--text-main); }
 .topic-navigation { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--border-color); padding-top: 25px; }

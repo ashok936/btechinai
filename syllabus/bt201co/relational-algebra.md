@@ -97,15 +97,15 @@ permalink: /syllabus/bt201co/relational-algebra/
       <li><strong>Theta Join ($r \bowtie_\theta s$) &amp; Equijoin:</strong> Cartesian product followed by selection $\sigma_\theta(r \times s)$. When $\theta$ uses only equality ($=$), it is called an <strong>equijoin</strong>.</li>
       <li><strong>Division ($r \div s$):</strong> answers <strong>"for ALL"</strong> questions — e.g. <em>"Find students who have enrolled in ALL core courses."</em>
         <p>If $r$ has schema $(A, B)$ and $s$ has schema $(B)$, then $r \div s$ returns all values of $A$ that appear paired with <em>every</em> value in $s$. Formally:</p>
-        <p style="text-align:center;">$$r \div s = \pi_A(r) - \pi_A\big((\pi_A(r) \times s) - r\big)$$</p>
+        <div class="formula-block">$$r \div s = \pi_A(r) - \pi_A\big((\pi_A(r) \times s) - r\big)$$</div>
         <p><strong>Intuition:</strong> $(\pi_A(r) \times s)$ lists every ideal (student, core-course) pair; subtracting actual enrolments $r$ leaves the <em>missing</em> pairs; projecting those students gives everyone who missed at least one course; subtracting them from all students leaves only those who took <strong>every</strong> core course!</p>
       </li>
     </ul>
 
     <h3>Extended Relational Algebra</h3>
     <ul>
-      <li><strong>Generalized Projection ($\pi_{F_1, F_2, \dots, F_n}(E)$):</strong> allows arithmetic or string expressions in the projection list, e.g. $\pi_{\text{roll\_no}, \text{marks} + 5}(\text{ENROLLS})$.</li>
-      <li><strong>Aggregation &amp; Grouping (${}_{G_1,\dots,G_k}\mathcal{G}_{F_1(A_1),\dots}(E)$):</strong> groups rows by $G_i$ and applies <code>sum</code>, <code>avg</code>, <code>count</code>, <code>min</code>, <code>max</code> — e.g. ${}_{\text{dept\_id}}\mathcal{G}_{\text{avg(marks)}}(\text{STUDENT})$.</li>
+      <li><strong>Generalized Projection ($\pi_{F_1, F_2, \dots, F_n}(E)$):</strong> allows arithmetic or string expressions in the projection list, e.g. $\pi_{\text{roll_no}, \text{marks} + 5}(\text{ENROLLS})$.</li>
+      <li><strong>Aggregation &amp; Grouping (${}_{G_1,\dots,G_k}\mathcal{G}_{F_1(A_1),\dots}(E)$):</strong> groups rows by $G_i$ and applies <code>sum</code>, <code>avg</code>, <code>count</code>, <code>min</code>, <code>max</code> — e.g. ${}_{\text{dept_id}}\mathcal{G}_{\text{avg(marks)}}(\text{STUDENT})$.</li>
       <li><strong>Outer Joins:</strong> preserve unmatched rows by padding the missing side with <code>NULL</code>:
         <ul>
           <li><strong>Left Outer Join ($r \mathbin{\text{⟕}} s$):</strong> keeps every row of $r$ (e.g. list all students, even those not yet enrolled in any course).</li>
@@ -122,7 +122,7 @@ permalink: /syllabus/bt201co/relational-algebra/
   <h2>Going Beyond: Query Trees &amp; How Databases Optimise Your SQL</h2>
   <div class="unit">
     <p>When you run a SQL query in PostgreSQL, the planner converts it into a <strong>relational algebra expression tree</strong> and applies algebraic equivalence rules to make it orders of magnitude faster. The most important rule is <strong>Selection Pushdown</strong>:</p>
-    <p style="text-align:center;">$$\sigma_{\text{dept\_id} = \text{'AI'}}(\text{STUDENT} \bowtie \text{ENROLLS}) \equiv \sigma_{\text{dept\_id} = \text{'AI'}}(\text{STUDENT}) \bowtie \text{ENROLLS}$$</p>
+    <div class="formula-block">$$\sigma_{\text{dept_id} = \text{'AI'}}(\text{STUDENT} \bowtie \text{ENROLLS}) \equiv \sigma_{\text{dept_id} = \text{'AI'}}(\text{STUDENT}) \bowtie \text{ENROLLS}$$</div>
     <p><strong>Why it matters:</strong> If NIET has 5,000 students and 50,000 enrolments, joining first and filtering second processes 50,000 rows; pushing $\sigma$ down to <code>STUDENT</code> first shrinks the input to ~200 AI students <em>before</em> the join even begins!</p>
   </div>
 </div>
@@ -306,6 +306,9 @@ runRA('select');
 {% endraw %}
 
 <style>
+.unit h3 { display: block; }
+.formula-block { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3px solid #111; border-radius: 6px; padding: 10px 14px; margin: 12px 0 16px; overflow-x: auto; }
+.formula-block mjx-container { margin: 4px 0 !important; }
 .back-link { font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--text-muted); border-bottom: 1px solid var(--border-color); padding-bottom: 4px; transition: all 0.2s ease; }
 .back-link:hover { color: var(--text-main); border-color: var(--text-main); }
 .topic-navigation { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--border-color); padding-top: 25px; }

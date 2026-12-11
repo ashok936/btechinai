@@ -17,30 +17,35 @@ permalink: /syllabus/bt201co/modification-of-database/
     <h3>1. Deletion ($r \leftarrow r - E$)</h3>
     <p>Deletion removes whole tuples from $r$ — you can never delete a single column value (to erase one field, you <em>update</em> it to <code>NULL</code>).</p>
     <ul>
-      <li><strong>Delete by condition:</strong> remove all students who scored below 40:<br>
-        $$\text{ENROLLS} \leftarrow \text{ENROLLS} - \sigma_{\text{marks} < 40}(\text{ENROLLS})$$
+      <li><strong>Delete by condition:</strong> remove all enrolments with marks below 40:
+        <div class="formula-block">$$\text{ENROLLS} \leftarrow \text{ENROLLS} - \sigma_{\text{marks} < 40}(\text{ENROLLS})$$</div>
       </li>
-      <li><strong>Delete using another relation:</strong> remove all students belonging to any department located in <em>Block C</em>:<br>
-        $$\text{STUDENT} \leftarrow \text{STUDENT} - \pi_{\text{roll\_no, name, dept\_id}}\big(\sigma_{\text{building} = \text{'Block C'}}(\text{STUDENT} \bowtie \text{DEPARTMENT})\big)$$
+      <li><strong>Delete using another relation:</strong> remove all students belonging to any department located in <em>Block C</em>:
+        <div class="formula-block">$$\begin{aligned}
+\text{STUDENT} \leftarrow \text{STUDENT} - \pi_{\text{roll_no, name, dept_id}}\big(&\sigma_{\text{building} = \text{'Block C'}}(\text{STUDENT} \bowtie \text{DEPARTMENT})\big)
+\end{aligned}$$</div>
       </li>
     </ul>
 
     <h3>2. Insertion ($r \leftarrow r \cup E$)</h3>
     <p>Insertion adds tuples from a constant set or a query result $E$ into $r$. The inserted tuples must match the <strong>arity</strong> and <strong>domains</strong> of $r$.</p>
     <ul>
-      <li><strong>Insert a constant tuple:</strong><br>
-        $$\text{STUDENT} \leftarrow \text{STUDENT} \cup \{(\text{'AI-05'}, \text{'Maya Lama'}, \text{'AI'}, 85)\}$$
+      <li><strong>Insert a constant tuple:</strong>
+        <div class="formula-block">$$\text{STUDENT} \leftarrow \text{STUDENT} \cup \{(\text{'AI-05'}, \text{'Maya Lama'}, \text{'AI'}, 85)\}$$</div>
       </li>
-      <li><strong>Insert from a query:</strong> copy every student who scored $\ge 90$ into a <code>DEANS_LIST</code> table:<br>
-        $$\text{DEANS\_LIST} \leftarrow \text{DEANS\_LIST} \cup \pi_{\text{roll\_no, name}}(\sigma_{\text{marks} \ge 90}(\text{STUDENT}))$$
+      <li><strong>Insert from a query:</strong> copy every student who scored $\ge 90$ into a <code>DEANS_LIST</code> table:
+        <div class="formula-block">$$\text{DEANS_LIST} \leftarrow \text{DEANS_LIST} \cup \pi_{\text{roll_no, name}}\big(\sigma_{\text{marks} \ge 90}(\text{STUDENT})\big)$$</div>
       </li>
     </ul>
 
     <h3>3. Updating (Generalized Projection)</h3>
     <p>To modify an attribute across <strong>all</strong> rows (e.g. give every student +5 grace marks):</p>
-    <p style="text-align:center;">$$\text{STUDENT} \leftarrow \pi_{\text{roll\_no, name, dept\_id, marks} + 5}(\text{STUDENT})$$</p>
+    <div class="formula-block">$$\text{STUDENT} \leftarrow \pi_{\text{roll_no, name, dept_id, marks} + 5}(\text{STUDENT})$$</div>
     <p>To modify only rows satisfying predicate $P$ (e.g. give +5 grace marks <em>only</em> to <code>AI</code> students while leaving everyone else untouched), split the table with $\sigma_P$ and union the two halves back together:</p>
-    <p style="text-align:center;">$$\text{STUDENT} \leftarrow \pi_{\text{roll\_no, name, dept\_id, marks}+5}(\sigma_{\text{dept\_id}=\text{'AI'}}(\text{STUDENT})) \cup \sigma_{\text{dept\_id}\neq\text{'AI'}}(\text{STUDENT})$$</p>
+    <div class="formula-block">$$\begin{aligned}
+\text{STUDENT} \leftarrow \; &\pi_{\text{roll_no, name, dept_id, marks}+5}\big(\sigma_{\text{dept_id}=\text{'AI'}}(\text{STUDENT})\big) \\
+&\cup \; \sigma_{\text{dept_id}\neq\text{'AI'}}(\text{STUDENT})
+\end{aligned}$$</div>
   </div>
 </div>
 
@@ -231,6 +236,9 @@ resetSim();
 {% endraw %}
 
 <style>
+.unit h3 { display: block; }
+.formula-block { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3px solid #111; border-radius: 6px; padding: 10px 14px; margin: 10px 0 14px; overflow-x: auto; }
+.formula-block mjx-container { margin: 4px 0 !important; }
 .back-link { font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--text-muted); border-bottom: 1px solid var(--border-color); padding-bottom: 4px; transition: all 0.2s ease; }
 .back-link:hover { color: var(--text-main); border-color: var(--text-main); }
 .topic-navigation { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--border-color); padding-top: 25px; }

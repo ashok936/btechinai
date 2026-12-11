@@ -21,7 +21,7 @@ permalink: /syllabus/bt201co/introduction-to-relational-databases/
   <h2>Mathematical Foundation of a Relation</h2>
   <div class="unit">
     <p>Formally, given sets (domains) $D_1, D_2, \dots, D_n$, a <strong>relation</strong> $r$ is a <em>subset</em> of their Cartesian product:</p>
-    <p style="text-align:center; font-weight:600;">$$r \subseteq D_1 \times D_2 \times \dots \times D_n$$</p>
+    <div class="formula-block">$$r \subseteq D_1 \times D_2 \times \dots \times D_n$$</div>
     <p>Think of $D_1 \times D_2 \times \dots \times D_n$ as the universe of <em>every conceivable combination</em> of roll numbers, names, programs and marks — including nonsense combinations that never happened. The relation $r$ at any moment is just the tiny subset of tuples that are <strong>actually true in the real world</strong> (the miniworld).</p>
 
     <h3>Formal vs. SQL Terminology</h3>
@@ -295,6 +295,9 @@ function testInsert(caseId) {
 {% endraw %}
 
 <style>
+.unit h3 { display: block; }
+.formula-block { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3px solid #111; border-radius: 6px; padding: 10px 14px; margin: 12px 0 16px; overflow-x: auto; }
+.formula-block mjx-container { margin: 4px 0 !important; }
 .back-link { font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--text-muted); border-bottom: 1px solid var(--border-color); padding-bottom: 4px; transition: all 0.2s ease; }
 .back-link:hover { color: var(--text-main); border-color: var(--text-main); }
 .topic-navigation { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--border-color); padding-top: 25px; }
