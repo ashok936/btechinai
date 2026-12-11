@@ -99,64 +99,155 @@ layout: default
       <!-- Semester 2 -->
       <div id="sem2" class="semester-panel">
         <div class="semester-header">
-          <h3>Semester II <span class="credits-badge">14 Total Credits</span></h3>
+          <h3>Semester II <span class="credits-badge">17 Total Credits</span></h3>
         </div>
         <div class="subject-list">
           <div class="subject-item">
             <div class="subject-info">
-              <h4>Object Oriented Programming</h4>
+              <h4><a href="{{ "/syllabus/bt151co/" | relative_url }}">Object Oriented Programming</a></h4>
               <span class="subject-credits">3 Credits</span>
             </div>
+            <p class="subject-desc">Classes, inheritance, exceptions, files, GUIs with Tkinter, database access and networking in Python.</p>
             <div class="subject-links">
-              <a href="#">Syllabus</a>
-              <a href="#">Old Questions</a>
+              <a href="{{ "/syllabus/bt151co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt151co/#old-questions" | relative_url }}">Old Questions</a>
             </div>
           </div>
           <div class="subject-item">
             <div class="subject-info">
-              <h4>Artificial Intelligence & Intelligent Systems</h4>
+              <h4><a href="{{ "/syllabus/bt152co/" | relative_url }}">Artificial Intelligence and Intelligent Systems</a></h4>
               <span class="subject-credits">3 Credits</span>
             </div>
+            <p class="subject-desc">Inference and reasoning, expert systems, neural networks and natural language processing.</p>
             <div class="subject-links">
-              <a href="#">Syllabus</a>
-              <a href="#">Old Questions</a>
+              <a href="{{ "/syllabus/bt152co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt152co/#old-questions" | relative_url }}">Old Questions</a>
             </div>
           </div>
           <div class="subject-item">
             <div class="subject-info">
-              <h4>Microprocessor & Assembly Language</h4>
+              <h4><a href="{{ "/syllabus/bt153co/" | relative_url }}">Microprocessor and Assembly Language</a></h4>
               <span class="subject-credits">3 Credits</span>
             </div>
+            <p class="subject-desc">8085 and 8086 architecture, instruction sets, interfacing, interrupts and assembly programming.</p>
             <div class="subject-links">
-              <a href="#">Syllabus</a>
-              <a href="#">Old Questions</a>
+              <a href="{{ "/syllabus/bt153co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt153co/#old-questions" | relative_url }}">Old Questions</a>
             </div>
           </div>
           <div class="subject-item">
             <div class="subject-info">
-              <h4>Linear Algebra & Statistics</h4>
+              <h4><a href="{{ "/syllabus/bt154co/" | relative_url }}">Probability and Statistics</a></h4>
               <span class="subject-credits">3 Credits</span>
             </div>
+            <p class="subject-desc">Descriptive statistics, probability, distributions, estimation and hypothesis testing for AI.</p>
             <div class="subject-links">
-              <a href="#">Syllabus</a>
-              <a href="#">Old Questions</a>
+              <a href="{{ "/syllabus/bt154co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt154co/#old-questions" | relative_url }}">Old Questions</a>
             </div>
           </div>
           <div class="subject-item">
             <div class="subject-info">
-              <h4>Project I</h4>
+              <h4><a href="{{ "/syllabus/bt155hs/" | relative_url }}">Linear Algebra</a></h4>
+              <span class="subject-credits">3 Credits</span>
+            </div>
+            <p class="subject-desc">Linear systems, matrices, determinants, vector spaces, eigenvalues and orthogonality.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt155hs/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt155hs/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt156co/" | relative_url }}">Project I</a></h4>
               <span class="subject-credits">2 Credits</span>
             </div>
+            <p class="subject-desc">A group project (up to 3 students) building Python software or an intelligent system.</p>
             <div class="subject-links">
-              <a href="#">Syllabus</a>
-              <a href="#">Old Questions</a>
+              <a href="{{ "/syllabus/bt156co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt156co/#old-questions" | relative_url }}">Old Questions</a>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Placeholders for Sem 3-8 -->
-      {% for i in (3..8) %}
+      <!-- Semester 3 -->
+      <div id="sem3" class="semester-panel">
+        <div class="semester-header">
+          <h3>Semester III <span class="credits-badge">17 Total Credits</span></h3>
+        </div>
+        <div class="subject-list">
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt201co/" | relative_url }}">Database Management System</a></h4>
+              <span class="subject-credits">3 Credits</span>
+            </div>
+            <p class="subject-desc">Database design, E-R modelling, relational algebra, SQL, normalization and transactions.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt201co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt201co/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt202co/" | relative_url }}">Data Structure and Algorithm</a></h4>
+              <span class="subject-credits">3 Credits</span>
+            </div>
+            <p class="subject-desc">Stacks, queues, linked lists, trees, sorting, searching, hashing and graphs.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt202co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt202co/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt203co/" | relative_url }}">Computer Organization</a></h4>
+              <span class="subject-credits">3 Credits</span>
+            </div>
+            <p class="subject-desc">Data representation, CPU and control unit design, memory hierarchy, I/O and pipelining.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt203co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt203co/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt204co/" | relative_url }}">Operating System</a></h4>
+              <span class="subject-credits">3 Credits</span>
+            </div>
+            <p class="subject-desc">Processes, scheduling, memory management, file systems, I/O and deadlocks.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt204co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt204co/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt205hs/" | relative_url }}">Differential Equations</a></h4>
+              <span class="subject-credits">3 Credits</span>
+            </div>
+            <p class="subject-desc">First and second order ODEs, their applications, PDEs and series solutions.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt205hs/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt205hs/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+          <div class="subject-item">
+            <div class="subject-info">
+              <h4><a href="{{ "/syllabus/bt206co/" | relative_url }}">Project II</a></h4>
+              <span class="subject-credits">2 Credits</span>
+            </div>
+            <p class="subject-desc">A group project (up to 3 students) building a database-backed Python application.</p>
+            <div class="subject-links">
+              <a href="{{ "/syllabus/bt206co/" | relative_url }}">Syllabus</a>
+              <a href="{{ "/syllabus/bt206co/#old-questions" | relative_url }}">Old Questions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Placeholders for Sem 4-8 -->
+      {% for i in (4..8) %}
         <div id="sem{{i}}" class="semester-panel">
           <div class="semester-header">
             <h3>Semester {{ i }} <span class="credits-badge">TBD</span></h3>
