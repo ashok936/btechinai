@@ -1,0 +1,525 @@
+{
+  "title": "Unit 2: Database System Concepts & Architecture Practice",
+  "questions": [
+    {
+      "type": "simple",
+      "text": "Which three things does every data model provide?",
+      "options": [
+        "Hardware, software and users",
+        "Structures, operations and constraints",
+        "Tables, indexes and views",
+        "Clients, servers and routers"
+      ],
+      "correct_option": 1,
+      "hint": "How data is organised, how it is changed, and what rules it obeys.",
+      "reasoning": "Every data model specifies structures (organisation), operations (reading/changing) and constraints (rules)."
+    },
+    {
+      "type": "simple",
+      "text": "Which data model stores data as a tree where every child record has exactly one parent?",
+      "options": [
+        "Relational model",
+        "Hierarchical model",
+        "Network model",
+        "Document model"
+      ],
+      "correct_option": 1,
+      "hint": "Used by IBM's IMS in the 1960s.",
+      "reasoning": "The hierarchical model organises records in a strict tree (one-to-many from parent to child)."
+    },
+    {
+      "type": "simple",
+      "text": "Which data model represents data as a graph where a child can have multiple parents via pointer sets?",
+      "options": [
+        "Hierarchical model",
+        "Network model",
+        "ER model",
+        "Relational model"
+      ],
+      "correct_option": 1,
+      "hint": "Standardised by CODASYL in 1971.",
+      "reasoning": "The network model allows multiple parents using pointers (sets), solving the hierarchical model's many-to-many limitation."
+    },
+    {
+      "type": "simple",
+      "text": "What is another name for a database schema?",
+      "options": [
+        "Extension",
+        "Snapshot",
+        "Intension",
+        "Tuple"
+      ],
+      "correct_option": 2,
+      "hint": "Schema = intension; instance = extension.",
+      "reasoning": "A schema (structure/design) is called the intension; an instance (data at a moment) is called the extension or snapshot."
+    },
+    {
+      "type": "simple",
+      "text": "When a new student row is inserted into STUDENT, what changes?",
+      "options": [
+        "Only the schema",
+        "Only the instance",
+        "Both the schema and the internal index definition",
+        "Neither"
+      ],
+      "correct_option": 1,
+      "hint": "INSERT is a DML operation.",
+      "reasoning": "Inserting rows changes the database instance (state); the schema changes only on DDL operations like ALTER TABLE."
+    },
+    {
+      "type": "simple",
+      "text": "How many conceptual schemas exist in the ANSI/SPARC three-schema architecture for one database?",
+      "options": [
+        "Zero",
+        "Exactly one",
+        "One per user group",
+        "One per disk drive"
+      ],
+      "correct_option": 1,
+      "hint": "External schemas are many; conceptual schema is...",
+      "reasoning": "There are many external views, exactly one conceptual schema for the whole organisation, and one internal schema."
+    },
+    {
+      "type": "simple",
+      "text": "Which DBMS architecture places an application server between the client (browser/app) and the database server?",
+      "options": [
+        "1-tier",
+        "2-tier",
+        "3-tier",
+        "Peer-to-peer"
+      ],
+      "correct_option": 2,
+      "hint": "Used by eSewa, Daraz and the PU result portal.",
+      "reasoning": "In 3-tier architecture, the client talks only to the application server, which holds business logic and connects to the DB."
+    },
+    {
+      "type": "simple",
+      "text": "Which architecture does SQLite inside a standalone mobile app use?",
+      "options": [
+        "1-tier",
+        "2-tier",
+        "3-tier",
+        "Distributed"
+      ],
+      "correct_option": 0,
+      "hint": "UI, logic and DB are all on one device.",
+      "reasoning": "1-tier (single-tier) puts the user interface, business logic and DBMS on the same machine."
+    },
+    {
+      "type": "simple",
+      "text": "Which SQL group do GRANT and REVOKE belong to?",
+      "options": [
+        "DDL",
+        "DML",
+        "DCL",
+        "TCL"
+      ],
+      "correct_option": 2,
+      "hint": "Stands for Data Control Language.",
+      "reasoning": "GRANT and REVOKE control user permissions and belong to DCL."
+    },
+    {
+      "type": "simple",
+      "text": "Which SQL group do COMMIT, ROLLBACK and SAVEPOINT belong to?",
+      "options": [
+        "DDL",
+        "DML",
+        "DCL",
+        "TCL"
+      ],
+      "correct_option": 3,
+      "hint": "Stands for Transaction Control Language.",
+      "reasoning": "TCL commands group database changes into atomic transactions."
+    },
+    {
+      "type": "simple",
+      "text": "Which PostgreSQL psql shortcut displays a table's columns, types and constraints from the data dictionary?",
+      "options": [
+        "\\q student",
+        "\\d student",
+        "\\c student",
+        "\\x student"
+      ],
+      "correct_option": 1,
+      "hint": "Short for 'describe'.",
+      "reasoning": "\\d student queries the system catalog and shows the table's schema, keys and constraints."
+    },
+    {
+      "type": "simple",
+      "text": "In Chen ER notation, how is a strong entity type drawn?",
+      "options": [
+        "Oval",
+        "Diamond",
+        "Single rectangle",
+        "Double rectangle"
+      ],
+      "correct_option": 2,
+      "hint": "Weak entities use double rectangles.",
+      "reasoning": "Strong entities are drawn as single rectangles; weak entities use double rectangles."
+    },
+    {
+      "type": "simple",
+      "text": "In Chen ER notation, how is a multi-valued attribute (like phone_no) drawn?",
+      "options": [
+        "Dashed oval",
+        "Double oval",
+        "Underlined oval",
+        "Double diamond"
+      ],
+      "correct_option": 1,
+      "hint": "Double line for 'many values'.",
+      "reasoning": "A double oval represents a multi-valued attribute; a dashed oval represents a derived attribute."
+    },
+    {
+      "type": "simple",
+      "text": "In Chen ER notation, how is a derived attribute (like age) drawn?",
+      "options": [
+        "Solid oval",
+        "Double oval",
+        "Dashed oval",
+        "Rectangle"
+      ],
+      "correct_option": 2,
+      "hint": "Computed on the fly, not physically stored.",
+      "reasoning": "Derived attributes are drawn with a dashed oval and are not stored as columns when mapped to tables."
+    },
+    {
+      "type": "simple",
+      "text": "What is a minimal super key called?",
+      "options": [
+        "Foreign key",
+        "Candidate key",
+        "Partial key",
+        "Composite attribute"
+      ],
+      "correct_option": 1,
+      "hint": "Each one is a 'candidate' to be chosen as the primary key.",
+      "reasoning": "A candidate key is a minimal super key — removing any attribute from it destroys uniqueness."
+    },
+    {
+      "type": "simple",
+      "text": "What is the degree of a relationship involving three entity types (e.g. DOCTOR prescribes MEDICINE to PATIENT)?",
+      "options": [
+        "Unary (1)",
+        "Binary (2)",
+        "Ternary (3)",
+        "Quaternary (4)"
+      ],
+      "correct_option": 2,
+      "hint": "Degree counts the number of participating entity types.",
+      "reasoning": "A relationship connecting three entity types has degree 3 and is called ternary."
+    },
+    {
+      "type": "simple",
+      "text": "In Chen notation, what does a double line connecting an entity to a relationship diamond mean?",
+      "options": [
+        "Partial participation",
+        "Total participation (mandatory)",
+        "Many-to-many cardinality",
+        "Derived relationship"
+      ],
+      "correct_option": 1,
+      "hint": "Every entity instance must participate (min &gt;= 1).",
+      "reasoning": "A double line indicates total participation (existence dependency); a single line indicates partial participation."
+    },
+    {
+      "type": "simple",
+      "text": "In Chen notation, how is an identifying relationship (linking a weak entity to its owner) drawn?",
+      "options": [
+        "Single diamond",
+        "Double diamond",
+        "Dashed diamond",
+        "Double oval"
+      ],
+      "correct_option": 1,
+      "hint": "Matches the double rectangle of the weak entity.",
+      "reasoning": "An identifying relationship is drawn as a double diamond."
+    },
+    {
+      "type": "simple",
+      "text": "How is the partial key (discriminator) of a weak entity underlined in a Chen ER diagram?",
+      "options": [
+        "Solid underline",
+        "Dashed underline",
+        "Double underline",
+        "Not underlined"
+      ],
+      "correct_option": 1,
+      "hint": "Primary keys get a solid underline; partial keys get...",
+      "reasoning": "Partial keys (such as dependent_name or bed_no) are underlined with a dashed line."
+    },
+    {
+      "type": "simple",
+      "text": "What is an active data dictionary?",
+      "options": [
+        "A spreadsheet maintained manually by analysts",
+        "A catalog updated automatically by the DBMS on every DDL statement",
+        "A backup tape stored offsite",
+        "A list of active user sessions"
+      ],
+      "correct_option": 1,
+      "hint": "Always in sync with the actual database.",
+      "reasoning": "An active data dictionary (like PostgreSQL pg_catalog) is maintained automatically by the DBMS and never goes out of date."
+    },
+    {
+      "type": "moderate",
+      "text": "Splitting ADDRESS into district, municipality and ward in the conceptual schema without breaking views that only show roll_no and name is an example of:",
+      "options": [
+        "Physical data independence",
+        "Logical data independence",
+        "Referential integrity",
+        "Total participation"
+      ],
+      "correct_option": 1,
+      "hint": "Conceptual schema changed &rarr; which independence?",
+      "reasoning": "Changes at the conceptual level that leave external views unaffected demonstrate logical data independence."
+    },
+    {
+      "type": "moderate",
+      "text": "Why is TRUNCATE classified as DDL while DELETE is classified as DML?",
+      "options": [
+        "TRUNCATE only works on views",
+        "TRUNCATE deallocates/resets the table storage structure rather than deleting rows one by one",
+        "DELETE drops the table schema",
+        "TRUNCATE is part of DCL"
+      ],
+      "correct_option": 1,
+      "hint": "DDL operates on table definitions/storage; DML operates on individual rows.",
+      "reasoning": "TRUNCATE resets the table at the storage/definition level (DDL), whereas DELETE removes rows via DML (and supports WHERE)."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the key difference between a composite attribute and a multi-valued attribute?",
+      "options": [
+        "Composite is always a key; multi-valued is never a key",
+        "Composite is one value made of smaller parts (address); multi-valued holds several values of the same kind (phone numbers)",
+        "Multi-valued attributes are derived",
+        "Composite attributes always create a new table"
+      ],
+      "correct_option": 1,
+      "hint": "Parts of one thing vs multiple occurrences of the same thing.",
+      "reasoning": "Composite attributes decompose into sub-attributes (flattened into columns); multi-valued attributes hold multiple values (mapped to a separate table)."
+    },
+    {
+      "type": "moderate",
+      "text": "In NIET's STUDENT(roll_no, pu_reg_no, citizenship_no, name, email, phone, dept_id), if roll_no is chosen as the primary key, what are {pu_reg_no}, {citizenship_no} and {email}?",
+      "options": [
+        "Foreign keys",
+        "Alternate (secondary) keys",
+        "Partial keys",
+        "Derived attributes"
+      ],
+      "correct_option": 1,
+      "hint": "Candidate keys not chosen as primary key.",
+      "reasoning": "Alternate keys are the remaining candidate keys after one is selected as the primary key."
+    },
+    {
+      "type": "moderate",
+      "text": "In EMPLOYEE SUPERVISES EMPLOYEE (a unary/recursive relationship), why are role names (supervisor, supervisee) needed?",
+      "options": [
+        "Because EMPLOYEE is a weak entity",
+        "Because the same entity type participates twice in different roles",
+        "Because SQL requires two tables for unary links",
+        "Because cardinality is always 1:1"
+      ],
+      "correct_option": 1,
+      "hint": "Both lines connect to the exact same rectangle.",
+      "reasoning": "Role names clarify which line represents the supervisor and which represents the supervisee when an entity relates to itself."
+    },
+    {
+      "type": "moderate",
+      "text": "When mapping a 1:N relationship (DEPARTMENT 1 — HAS — N STUDENT) to relational tables, where does the foreign key go?",
+      "options": [
+        "Into a new bridge table",
+        "Into DEPARTMENT (the 1 side)",
+        "Into STUDENT (the N side)",
+        "Into both tables"
+      ],
+      "correct_option": 2,
+      "hint": "A department row cannot hold a list of roll numbers.",
+      "reasoning": "Rule 4 places the primary key of the '1' side (dept_id) as a foreign key on the 'N' side (STUDENT)."
+    },
+    {
+      "type": "moderate",
+      "text": "When mapping an M:N relationship (STUDENT M — ENROLLS(marks) — N COURSE), what is created?",
+      "options": [
+        "A foreign key in STUDENT only",
+        "A foreign key in COURSE only",
+        "A new junction table ENROLLS(roll_no, course_code, marks) with composite PK (roll_no, course_code)",
+        "No changes are needed"
+      ],
+      "correct_option": 2,
+      "hint": "Mapping Rule 5.",
+      "reasoning": "M:N relationships always produce a new junction (bridge) table holding both foreign keys as its composite PK plus any relationship attributes."
+    },
+    {
+      "type": "moderate",
+      "text": "How is a multi-valued attribute like {phone} on STUDENT mapped to relational tables (Rule 6)?",
+      "options": [
+        "Store comma-separated phone numbers in one column",
+        "Create a new table STUDENT_PHONE(roll_no, phone_no) with PK (roll_no, phone_no)",
+        "Drop the attribute like a derived attribute",
+        "Make phone_no the primary key of STUDENT"
+      ],
+      "correct_option": 1,
+      "hint": "Preserves atomic values (1NF) without limiting the number of phones.",
+      "reasoning": "Rule 6 creates a separate table containing the owner's primary key (as FK) and the attribute value together as the composite primary key."
+    },
+    {
+      "type": "moderate",
+      "text": "In Crow's foot notation, what does the end symbol ──│&lt; mean?",
+      "options": [
+        "Exactly one (1, mandatory)",
+        "Zero or one (1, optional)",
+        "One or many (N, mandatory)",
+        "Zero or many (N, optional)"
+      ],
+      "correct_option": 2,
+      "hint": "Bar = mandatory (min 1); crow's foot = many.",
+      "reasoning": "The vertical bar indicates minimum 1 (mandatory/total) and the crow's foot indicates many (N)."
+    },
+    {
+      "type": "moderate",
+      "text": "Why should you NOT draw foreign keys as attributes in an ER diagram?",
+      "options": [
+        "Foreign keys are illegal in PostgreSQL",
+        "In ER, the link is represented by the relationship diamond; foreign keys are created later during relational mapping",
+        "Foreign keys are always derived attributes",
+        "ER diagrams only show weak entities"
+      ],
+      "correct_option": 1,
+      "hint": "ER is conceptual; foreign keys are relational implementation details.",
+      "reasoning": "Relationships already express associations in ER; foreign keys are introduced when applying ER-to-relational mapping rules."
+    },
+    {
+      "type": "difficult",
+      "text": "For relation R(A, B, C, D) with candidate keys A and B only, how many super keys exist?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "16"
+      ],
+      "correct_option": 1,
+      "hint": "Use inclusion-exclusion: |with A| + |with B| - |with both A and B|.",
+      "reasoning": "Sets containing A: 2^3 = 8. Sets containing B: 2^3 = 8. Sets containing both A and B: 2^2 = 4. Total = 8 + 8 - 4 = 12."
+    },
+    {
+      "type": "difficult",
+      "text": "For relation R(A, B, C, D, E) with candidate keys A and BC, how many super keys exist?",
+      "options": [
+        "16",
+        "20",
+        "24",
+        "28"
+      ],
+      "correct_option": 1,
+      "hint": "2^4 + 2^3 - 2^2.",
+      "reasoning": "Containing A: 2^4 = 16; containing BC: 2^3 = 8; containing ABC: 2^2 = 4. Inclusion-exclusion gives 16 + 8 - 4 = 20."
+    },
+    {
+      "type": "difficult",
+      "text": "An ER diagram has 4 strong entities, 1 weak entity, 2 one-to-many relationships, 1 one-to-one, 2 many-to-many, 1 ternary relationship and 2 multi-valued attributes. What is the minimum number of tables?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "13"
+      ],
+      "correct_option": 1,
+      "hint": "Count strong + weak + M:N + ternary + multi-valued (1:1 and 1:N add columns, not tables).",
+      "reasoning": "4 (strong) + 1 (weak) + 2 (M:N) + 1 (ternary) + 2 (multi-valued) = 10 tables."
+    },
+    {
+      "type": "difficult",
+      "text": "In EMPLOYEE (0,1) — MANAGES — (1,1) DEPARTMENT, where should the foreign key be placed when mapping this 1:1 relationship (Rule 3)?",
+      "options": [
+        "In EMPLOYEE, so every employee has a managed_dept column",
+        "In DEPARTMENT (the total-participation side), so the FK is never NULL",
+        "In a mandatory third table",
+        "Nowhere — 1:1 relationships need no keys"
+      ],
+      "correct_option": 1,
+      "hint": "Avoid storing mostly NULL values.",
+      "reasoning": "Rule 3 places the FK on the total-participation side (DEPARTMENT), ensuring every row has a non-NULL manager FK."
+    },
+    {
+      "type": "difficult",
+      "text": "In the NIET Library ER design, why does changing the requirement from 'current loan only' to 'keep full loan history' change BORROWS from 1:N to M:N?",
+      "options": [
+        "Because books lose their ISBN",
+        "Because over time the same copy can be borrowed by many members and one member can borrow many copies, requiring a LOAN table with issue_date in the key",
+        "Because COPY stops being a weak entity",
+        "Because fine becomes a primary key"
+      ],
+      "correct_option": 1,
+      "hint": "A single FK on COPY can only hold one member at a time.",
+      "reasoning": "Storing a FK on COPY overwrites the previous borrower; keeping history makes the relationship M:N over time, requiring a separate LOAN table."
+    },
+    {
+      "type": "difficult",
+      "text": "In the Hospital case study, DEPARTMENT references DOCTOR (head_doctor_id) and DOCTOR references DEPARTMENT (dept_id). How do you create these tables in SQL?",
+      "options": [
+        "It is impossible in SQL",
+        "Create both tables first, then add one of the foreign keys with ALTER TABLE",
+        "Drop both primary keys",
+        "Merge DOCTOR and PATIENT"
+      ],
+      "correct_option": 1,
+      "hint": "Break the circular reference during DDL.",
+      "reasoning": "Circular foreign keys are resolved by creating both tables first and then adding the second FK constraint via ALTER TABLE."
+    },
+    {
+      "type": "difficult",
+      "text": "In the Digital Wallet case study, TXN has two nullable foreign keys (to_wallet and merchant_id), and every transaction must target exactly one of them. Which SQL constraint enforces this?",
+      "options": [
+        "PRIMARY KEY (to_wallet, merchant_id)",
+        "CHECK ((to_wallet IS NULL) &lt;&gt; (merchant_id IS NULL))",
+        "UNIQUE (to_wallet, merchant_id)",
+        "NOT NULL on both columns"
+      ],
+      "correct_option": 1,
+      "hint": "Logical XOR: one must be NULL and the other non-NULL.",
+      "reasoning": "CHECK ((to_wallet IS NULL) <> (merchant_id IS NULL)) enforces exclusive-or so exactly one target is populated."
+    },
+    {
+      "type": "difficult",
+      "text": "In the Food Delivery case study, why is price_at_order stored in ORDER_LINE even though MENU_ITEM already has a price column?",
+      "options": [
+        "It is a design mistake that violates all rules",
+        "Controlled redundancy for history: if a restaurant raises prices later, past bills must remain unchanged",
+        "Because SQL cannot join ORDER_LINE and MENU_ITEM",
+        "Because price_at_order is a derived attribute"
+      ],
+      "correct_option": 1,
+      "hint": "What happens to last month's receipt if momo prices increase today?",
+      "reasoning": "Copying price_at_order at purchase time is deliberate controlled redundancy so historical invoices stay accurate."
+    },
+    {
+      "type": "difficult",
+      "text": "In Sajha Yatayat's TICKET(ticket_no, passenger_name, phone, bus_no, travel_date, seat_no, fare), why is {bus_no, travel_date, seat_no} declared UNIQUE as an alternate key?",
+      "options": [
+        "To make fare optional",
+        "To enforce the business rule that a seat on a bus on a given date cannot be double-booked",
+        "Because ticket_no can be NULL",
+        "Because bus_no alone is unique"
+      ],
+      "correct_option": 1,
+      "hint": "Business rules decide keys and UNIQUE constraints.",
+      "reasoning": "Even with ticket_no as PK, declaring {bus_no, travel_date, seat_no} UNIQUE prevents selling the same seat twice on the same trip."
+    },
+    {
+      "type": "difficult",
+      "text": "In the Hospital case study, if a patient can have several emergency contacts (each with name, relation and phone), why should EMERGENCY_CONTACT be a weak entity rather than a multi-valued attribute?",
+      "options": [
+        "Multi-valued attributes cannot store text",
+        "Because each emergency contact has several attributes of its own (name, relation, phone) and no independent key",
+        "Because patients cannot have more than one contact",
+        "Because weak entities do not need foreign keys"
+      ],
+      "correct_option": 1,
+      "hint": "Apply the entity vs attribute test.",
+      "reasoning": "Since we store multiple facts (name, relation, phone) about each contact and it exists only through its patient, it is modelled as a weak entity."
+    }
+  ]
+}

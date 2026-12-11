@@ -1,0 +1,525 @@
+{
+  "title": "Unit 1: DBMS Introduction Practice",
+  "questions": [
+    {
+      "type": "simple",
+      "text": "What is raw, unprocessed facts with implicit meaning called?",
+      "options": [
+        "Information",
+        "Data",
+        "Metadata",
+        "Schema"
+      ],
+      "correct_option": 1,
+      "hint": "It is the raw input before processing.",
+      "reasoning": "Data are raw, recorded facts (such as '78' or 'Ram Sharma') that gain context once processed into information."
+    },
+    {
+      "type": "simple",
+      "text": "What is 'data about data' called in a DBMS?",
+      "options": [
+        "Tuple",
+        "Instance",
+        "Metadata",
+        "Domain"
+      ],
+      "correct_option": 2,
+      "hint": "It describes table names, column types and constraints.",
+      "reasoning": "Metadata describes the structure, data types and constraints of stored data and lives in the system catalog."
+    },
+    {
+      "type": "simple",
+      "text": "Where does a DBMS store its metadata?",
+      "options": [
+        "In application source code",
+        "In the system catalog / data dictionary",
+        "In a temporary log buffer only",
+        "In user views only"
+      ],
+      "correct_option": 1,
+      "hint": "This gives the database its self-describing nature.",
+      "reasoning": "A DBMS stores metadata in the system catalog (data dictionary), making the database self-describing."
+    },
+    {
+      "type": "simple",
+      "text": "In Elmasri's definition, what is the part of the real world represented by a database called?",
+      "options": [
+        "Miniworld (Universe of Discourse)",
+        "Catalog",
+        "Internal schema",
+        "Data warehouse"
+      ],
+      "correct_option": 0,
+      "hint": "Also abbreviated UoD.",
+      "reasoning": "Elmasri calls the aspect of the real world modelled by a database the miniworld or Universe of Discourse (UoD)."
+    },
+    {
+      "type": "simple",
+      "text": "Who proposed the relational data model in 1970?",
+      "options": [
+        "Peter Chen",
+        "E. F. Codd",
+        "Michael Stonebraker",
+        "C. J. Date"
+      ],
+      "correct_option": 1,
+      "hint": "He worked at IBM and later published 12 rules for RDBMS.",
+      "reasoning": "Edgar F. Codd of IBM proposed the relational model in his landmark 1970 paper."
+    },
+    {
+      "type": "simple",
+      "text": "In relational terminology, what is a single row of a table called?",
+      "options": [
+        "Attribute",
+        "Domain",
+        "Tuple",
+        "Degree"
+      ],
+      "correct_option": 2,
+      "hint": "Formal term for a record.",
+      "reasoning": "A row is formally called a tuple, a column an attribute, and a table a relation."
+    },
+    {
+      "type": "simple",
+      "text": "What is the number of columns (attributes) in a relation called?",
+      "options": [
+        "Cardinality",
+        "Degree (arity)",
+        "Domain",
+        "Instance"
+      ],
+      "correct_option": 1,
+      "hint": "Rows = cardinality; columns = ?",
+      "reasoning": "Degree (or arity) is the number of attributes/columns in a relation; cardinality is the number of rows."
+    },
+    {
+      "type": "simple",
+      "text": "What is the number of rows (tuples) in a relation at a given moment called?",
+      "options": [
+        "Degree",
+        "Schema",
+        "Cardinality",
+        "Domain"
+      ],
+      "correct_option": 2,
+      "hint": "It changes whenever rows are inserted or deleted.",
+      "reasoning": "Cardinality is the count of tuples (rows) currently in a relation."
+    },
+    {
+      "type": "simple",
+      "text": "Which of the following is an open-source Object-Relational DBMS (ORDBMS)?",
+      "options": [
+        "PostgreSQL",
+        "Microsoft Access",
+        "Redis",
+        "IBM IMS"
+      ],
+      "correct_option": 0,
+      "hint": "Descended from Michael Stonebraker's Postgres project.",
+      "reasoning": "PostgreSQL is the best-known open-source ORDBMS, supporting user-defined types, arrays and table inheritance."
+    },
+    {
+      "type": "simple",
+      "text": "Which SQL sublanguage is used to define and modify table structures?",
+      "options": [
+        "DML",
+        "DDL",
+        "DCL",
+        "TCL"
+      ],
+      "correct_option": 1,
+      "hint": "Includes CREATE, ALTER and DROP.",
+      "reasoning": "Data Definition Language (DDL) defines and alters database schemas."
+    },
+    {
+      "type": "simple",
+      "text": "Which SQL sublanguage includes SELECT, INSERT, UPDATE and DELETE?",
+      "options": [
+        "DDL",
+        "DML",
+        "DCL",
+        "TCL"
+      ],
+      "correct_option": 1,
+      "hint": "Stands for Data Manipulation Language.",
+      "reasoning": "DML commands read and modify the data stored in database tables."
+    },
+    {
+      "type": "simple",
+      "text": "What does ACID stand for in database transactions?",
+      "options": [
+        "Access, Control, Isolation, Data",
+        "Atomicity, Consistency, Isolation, Durability",
+        "Atomicity, Concurrency, Integrity, Durability",
+        "Allocation, Consistency, Indexing, Distribution"
+      ],
+      "correct_option": 1,
+      "hint": "Four classic properties of reliable transactions.",
+      "reasoning": "ACID stands for Atomicity, Consistency, Isolation and Durability."
+    },
+    {
+      "type": "simple",
+      "text": "Which database user group uses pre-written canned transactions through forms (e.g. bank tellers)?",
+      "options": [
+        "Sophisticated users",
+        "Naive (parametric) users",
+        "Database designers",
+        "Tool developers"
+      ],
+      "correct_option": 1,
+      "hint": "The largest group of end users.",
+      "reasoning": "Naive (parametric) users repeatedly run canned transactions via forms, such as tellers or admission clerks."
+    },
+    {
+      "type": "simple",
+      "text": "Who has chief authority for defining schemas, granting permissions and planning backups?",
+      "options": [
+        "Casual user",
+        "Database Administrator (DBA)",
+        "Application programmer",
+        "Naive user"
+      ],
+      "correct_option": 1,
+      "hint": "Abbreviated DBA.",
+      "reasoning": "The Database Administrator (DBA) manages schemas, authorisation, tuning, and backup/recovery."
+    },
+    {
+      "type": "simple",
+      "text": "Which type of database is designed for day-to-day operational transactions like ATM withdrawals?",
+      "options": [
+        "OLAP",
+        "OLTP",
+        "Data warehouse",
+        "Graph store only"
+      ],
+      "correct_option": 1,
+      "hint": "Stands for Online Transaction Processing.",
+      "reasoning": "OLTP (Online Transaction Processing) handles fast, frequent, current operational transactions."
+    },
+    {
+      "type": "simple",
+      "text": "Which type of database stores historical, summarised data for complex analytical queries?",
+      "options": [
+        "OLTP",
+        "OLAP / Data warehouse",
+        "Desktop database",
+        "Embedded database"
+      ],
+      "correct_option": 1,
+      "hint": "Stands for Online Analytical Processing.",
+      "reasoning": "OLAP systems and data warehouses store historical, integrated data for decision support and trend analysis."
+    },
+    {
+      "type": "simple",
+      "text": "Which NoSQL database type stores data as JSON/BSON documents?",
+      "options": [
+        "Key-value store",
+        "Document database",
+        "Graph database",
+        "Wide-column store"
+      ],
+      "correct_option": 1,
+      "hint": "Examples include MongoDB and CouchDB.",
+      "reasoning": "Document databases such as MongoDB and CouchDB store self-describing JSON/BSON documents."
+    },
+    {
+      "type": "simple",
+      "text": "What is a virtual table derived from base tables that is not explicitly stored?",
+      "options": [
+        "Index",
+        "View",
+        "Catalog",
+        "Trigger"
+      ],
+      "correct_option": 1,
+      "hint": "Created with CREATE VIEW.",
+      "reasoning": "A view is a virtual table providing a tailored external perspective of the database for a user group."
+    },
+    {
+      "type": "simple",
+      "text": "Which of the following is an example of semi-structured data?",
+      "options": [
+        "A fixed-column relational table",
+        "JSON or XML documents",
+        "Raw audio recordings",
+        "Scanned answer sheets"
+      ],
+      "correct_option": 1,
+      "hint": "Has tags or keys but no rigid table schema.",
+      "reasoning": "JSON, XML and email headers have tags/keys without a rigid schema, making them semi-structured."
+    },
+    {
+      "type": "simple",
+      "text": "How many rules are actually in 'Codd's 12 rules' (1985)?",
+      "options": [
+        "10",
+        "12",
+        "13 (numbered 0 to 12)",
+        "15"
+      ],
+      "correct_option": 2,
+      "hint": "Don't forget Rule 0 (Foundation rule).",
+      "reasoning": "Codd's rules are numbered 0 through 12, making 13 rules in total."
+    },
+    {
+      "type": "moderate",
+      "text": "In a file-processing system, if a crash happens after debiting account A but before crediting account B, which problem is demonstrated?",
+      "options": [
+        "Data isolation",
+        "Atomicity problem",
+        "Data redundancy",
+        "Security problem"
+      ],
+      "correct_option": 1,
+      "hint": "Think 'all-or-nothing'.",
+      "reasoning": "Atomicity requires that either all operations of a transfer succeed or none do; file systems cannot guarantee this."
+    },
+    {
+      "type": "moderate",
+      "text": "Two clerks withdraw from the same account at the same instant, and one update overwrites the other. Which file-system drawback is this?",
+      "options": [
+        "Concurrent-access anomaly",
+        "Data isolation",
+        "Metadata loss",
+        "Impedance mismatch"
+      ],
+      "correct_option": 0,
+      "hint": "Happens when multiple users modify the same data simultaneously.",
+      "reasoning": "Without concurrency control, simultaneous updates cause lost updates and other concurrent-access anomalies."
+    },
+    {
+      "type": "moderate",
+      "text": "What does Codd's Rule 4 (Dynamic online catalog) require?",
+      "options": [
+        "Catalog metadata must be stored as tables and queried with the same language as user data",
+        "Every table must have a B+-tree index",
+        "All views must be materialised on disk",
+        "NULLs must be stored as zero"
+      ],
+      "correct_option": 0,
+      "hint": "Think of querying information_schema with SQL.",
+      "reasoning": "Rule 4 states that the system catalog itself is represented relationally and queried using the same relational language."
+    },
+    {
+      "type": "moderate",
+      "text": "According to Stonebraker's classification matrix, which system fits 'Complex data + Query needed'?",
+      "options": [
+        "File system",
+        "RDBMS",
+        "OODBMS",
+        "ORDBMS"
+      ],
+      "correct_option": 3,
+      "hint": "Combines complex types with declarative SQL querying.",
+      "reasoning": "Stonebraker mapped Simple/No-query to File system, Simple/Query to RDBMS, Complex/No-query to OODBMS, and Complex/Query to ORDBMS."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the 'impedance mismatch' that motivated OODBMS and ORDBMS?",
+      "options": [
+        "Slow network cables between client and server",
+        "The friction of mapping complex object-oriented structures onto flat relational tables",
+        "Using uppercase SQL keywords with lowercase table names",
+        "Differences between HDD and SSD block sizes"
+      ],
+      "correct_option": 1,
+      "hint": "Occurs between OOP languages and flat 1NF tables.",
+      "reasoning": "Forcing nested, complex objects into flat atomic tables requires awkward joins and translation — the impedance mismatch."
+    },
+    {
+      "type": "moderate",
+      "text": "Which SQL standard introduced object-relational features such as structured types and inheritance?",
+      "options": [
+        "SQL-86",
+        "SQL-92",
+        "SQL:1999 (SQL3)",
+        "SQL:2023"
+      ],
+      "correct_option": 2,
+      "hint": "Published at the end of the 1990s.",
+      "reasoning": "SQL:1999 (often called SQL3) standardised user-defined types, inheritance, arrays and LOBs for ORDBMSs."
+    },
+    {
+      "type": "moderate",
+      "text": "In the three-schema architecture, which level describes how data is stored on disk (indexes, heap files, compression)?",
+      "options": [
+        "External level",
+        "Conceptual level",
+        "Internal level",
+        "Application level"
+      ],
+      "correct_option": 2,
+      "hint": "Closest to physical storage.",
+      "reasoning": "The internal (physical) schema specifies file organisations, record layouts, indexes and access paths."
+    },
+    {
+      "type": "moderate",
+      "text": "Adding a B+-tree index on roll_no without changing any SQL queries or application code is an example of:",
+      "options": [
+        "Logical data independence",
+        "Physical data independence",
+        "Referential integrity",
+        "Controlled redundancy"
+      ],
+      "correct_option": 1,
+      "hint": "An index is an internal/physical change.",
+      "reasoning": "Changing the internal schema (adding an index) without affecting the conceptual schema or apps is physical data independence."
+    },
+    {
+      "type": "moderate",
+      "text": "Which of the following is NOT one of Elmasri's four main characteristics of the database approach?",
+      "options": [
+        "Self-describing nature",
+        "Insulation between programs and data",
+        "Support of multiple views",
+        "Zero hardware or training cost"
+      ],
+      "correct_option": 3,
+      "hint": "A DBMS actually has higher initial cost than flat files.",
+      "reasoning": "Elmasri's four characteristics are self-describing nature, program-data insulation/abstraction, multiple views, and multi-user transaction sharing."
+    },
+    {
+      "type": "moderate",
+      "text": "In a distributed database, what is a system called when different sites run different DBMS software?",
+      "options": [
+        "Homogeneous DDBMS",
+        "Heterogeneous (federated) DDBMS",
+        "Centralised DBMS",
+        "Standalone DBMS"
+      ],
+      "correct_option": 1,
+      "hint": "Hetero = different.",
+      "reasoning": "A heterogeneous DDBMS uses different DBMS software across sites (also called federated/multidatabase when sites keep autonomy)."
+    },
+    {
+      "type": "difficult",
+      "text": "Why is logical data independence harder to achieve than physical data independence?",
+      "options": [
+        "Disk drives cannot be upgraded online",
+        "Application programs depend heavily on the logical structure (tables and columns) of the data they access",
+        "SQL does not support ALTER TABLE",
+        "Physical storage never changes"
+      ],
+      "correct_option": 1,
+      "hint": "Think about what application queries reference by name.",
+      "reasoning": "Applications directly reference logical tables and columns, so insulating them from conceptual changes requires complex view mappings."
+    },
+    {
+      "type": "difficult",
+      "text": "Which of Codd's rules prevents a low-level record-at-a-time interface from bypassing integrity constraints or security?",
+      "options": [
+        "Rule 2: Guaranteed access rule",
+        "Rule 6: View updating rule",
+        "Rule 10: Integrity independence",
+        "Rule 12: Non-subversion rule"
+      ],
+      "correct_option": 3,
+      "hint": "It is the final rule in the list.",
+      "reasoning": "Rule 12 (Non-subversion rule) ensures any low-level interface cannot subvert relational integrity or security rules."
+    },
+    {
+      "type": "difficult",
+      "text": "In SQL:1999 ORDBMS syntax, what does NOT FINAL mean in CREATE TYPE Person AS (...) NOT FINAL;?",
+      "options": [
+        "The table cannot be dropped",
+        "Subtypes may be created under this type",
+        "Attributes can hold NULL values",
+        "The type is stored only in RAM"
+      ],
+      "correct_option": 1,
+      "hint": "Think of inheritance in OOP.",
+      "reasoning": "NOT FINAL permits creating subtypes (such as Student UNDER Person) that inherit from Person."
+    },
+    {
+      "type": "difficult",
+      "text": "Which ACID property ensures that another user checking balances never sees account A debited before account B is credited?",
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "correct_option": 2,
+      "hint": "Hides intermediate/partial states from concurrent transactions.",
+      "reasoning": "Isolation prevents concurrent transactions from observing each other's uncommitted partial results."
+    },
+    {
+      "type": "difficult",
+      "text": "How does Elmasri's 'controlled redundancy' differ from file-system redundancy?",
+      "options": [
+        "Controlled redundancy forbids storing any derived data",
+        "Controlled redundancy is deliberate (e.g. for performance) and kept consistent by the DBMS",
+        "File systems keep copies automatically synchronised",
+        "Controlled redundancy means duplicating entire databases on every client PC"
+      ],
+      "correct_option": 1,
+      "hint": "Key word: controlled.",
+      "reasoning": "In a DBMS, any intentional duplication for query speed is tracked and kept consistent automatically, unlike uncontrolled file-system copies."
+    },
+    {
+      "type": "difficult",
+      "text": "In PostgreSQL ORDBMS syntax, if table teacher has column address of composite type address_t(street, city, ward), how do you select the city?",
+      "options": [
+        "SELECT address-&gt;city FROM teacher;",
+        "SELECT (address).city FROM teacher;",
+        "SELECT city(address) FROM teacher;",
+        "SELECT address[city] FROM teacher;"
+      ],
+      "correct_option": 1,
+      "hint": "Parentheses around the column name prevent PostgreSQL from treating it as a table name.",
+      "reasoning": "PostgreSQL uses (address).city to access a field inside a composite/structured column."
+    },
+    {
+      "type": "difficult",
+      "text": "Which scenario is the BEST case for NOT using a full general-purpose DBMS?",
+      "options": [
+        "A university storing student admissions, exams and fees for 5,000 students",
+        "An embedded microcontroller with tight memory and strict real-time sensor logging for a single process",
+        "A national bank processing thousands of concurrent ATM withdrawals",
+        "An e-commerce marketplace with products, carts and orders"
+      ],
+      "correct_option": 1,
+      "hint": "Review Elmasri Sec. 1.7: when not to use a DBMS.",
+      "reasoning": "Embedded, single-user systems with limited storage and stringent real-time constraints cannot afford full DBMS overhead."
+    },
+    {
+      "type": "difficult",
+      "text": "What is the key difference between procedural DML and declarative (non-procedural) DML?",
+      "options": [
+        "Procedural DML only reads data; declarative DML only writes data",
+        "Procedural DML specifies both what data is needed and how to retrieve it; declarative DML specifies only what data is needed",
+        "Declarative DML requires pointer navigation",
+        "Procedural DML is used only for GRANT and REVOKE"
+      ],
+      "correct_option": 1,
+      "hint": "SQL is declarative.",
+      "reasoning": "Declarative DML (like SQL) lets the user state what data is wanted while the DBMS query optimiser decides how to fetch it."
+    },
+    {
+      "type": "difficult",
+      "text": "In C. J. Date's view of ORDBMS ('The Third Manifesto'), why is he cautious about complex nested object features?",
+      "options": [
+        "SQL cannot handle integers",
+        "A properly designed relational system with strong user-defined domains already gives most benefits without breaking relational simplicity",
+        "Object-oriented programming is obsolete",
+        "RDBMS cannot store text"
+      ],
+      "correct_option": 1,
+      "hint": "Date emphasises keeping the relational model clean via domains.",
+      "reasoning": "Date argues that full support for user-defined domains in a clean relational model achieves the goals without complicating relations."
+    },
+    {
+      "type": "difficult",
+      "text": "Which combination accurately classifies a modern bank's core transaction database?",
+      "options": [
+        "Single-user, centralised, OLAP, flat-file",
+        "Multi-user (enterprise), relational, OLTP, ACID-compliant",
+        "Standalone, hierarchical, read-only, NoSQL",
+        "Embedded, key-value, single-user, OLAP"
+      ],
+      "correct_option": 1,
+      "hint": "A single database can belong to multiple classifications at once.",
+      "reasoning": "A core banking system serves thousands of concurrent users (enterprise), uses relational tables, processes daily transactions (OLTP) and requires strict ACID guarantees."
+    }
+  ]
+}

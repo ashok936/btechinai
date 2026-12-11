@@ -20,22 +20,26 @@ nav_exclude: true
   <div class="unit">
     <h3>Unit 1: Introduction <span class="unit-hours">[4 Hrs]</span></h3>
     <ul>
-      <li>1.1 Definition of database, DBMS, RDBMS, ORDBMS</li>
-      <li>1.2 Definition of database system, Types and Characteristics of database</li>
-      <li>1.3 Advantages and disadvantages of using DBMS</li>
+      <li><a href="/syllabus/bt201co/database-dbms-rdbms-ordbms/">1.1 Definition of database, DBMS, RDBMS, ORDBMS</a></li>
+      <li><a href="/syllabus/bt201co/database-system-types-characteristics/">1.2 Definition of database system, Types and Characteristics of database</a></li>
+      <li><a href="/syllabus/bt201co/advantages-disadvantages-dbms/">1.3 Advantages and disadvantages of using DBMS</a></li>
+      <li><a href="/syllabus/bt201co/unit1-review/">Unit 1 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit1_dbms" %}
   </div>
 
   <div class="unit">
     <h3>Unit 2: Database Systems Concepts and Architecture <span class="unit-hours">[8 Hrs]</span></h3>
     <ul>
-      <li>2.1 Data models, Schemas and instances</li>
-      <li>2.2 DBMS architecture and data independence</li>
-      <li>2.3 Database languages and interfaces</li>
-      <li>2.4 Degree of relationship, Cardinality, Data dictionary</li>
-      <li>2.5 E-R model: Strong and weak entity types, Attributes, Types of keys, Relationship types</li>
-      <li>2.6 E-R diagram</li>
+      <li><a href="/syllabus/bt201co/data-models-schemas-instances/">2.1 Data models, Schemas and instances</a></li>
+      <li><a href="/syllabus/bt201co/dbms-architecture-data-independence/">2.2 DBMS architecture and data independence</a></li>
+      <li><a href="/syllabus/bt201co/database-languages-interfaces/">2.3 Database languages and interfaces</a></li>
+      <li><a href="/syllabus/bt201co/relationships-cardinality-data-dictionary/">2.4 Degree of relationship, Cardinality, Data dictionary</a></li>
+      <li><a href="/syllabus/bt201co/er-model-entities-attributes-keys/">2.5 E-R model: Strong and weak entity types, Attributes, Types of keys, Relationship types</a></li>
+      <li><a href="/syllabus/bt201co/er-diagram-and-mapping/">2.6 E-R diagram</a></li>
+      <li><a href="/syllabus/bt201co/unit2-review/">Unit 2 Review: Case Studies, Practice and Exam Questions</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit2_dbms" %}
   </div>
 
   <div class="unit">
