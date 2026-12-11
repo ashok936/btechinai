@@ -129,7 +129,7 @@ permalink: /syllabus/bt101co/arithmetic-operators/
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">
-      <a href="/syllabus/bt101co/eval-function/">← Previous: 2.8 The eval() Function</a>
+      <a href="/syllabus/bt101co/unit2-review/">← Previous: Unit 2 Review: Summary, Key Terms and Exam Questions</a>
     </div>
     <div class="next-topic">
        <a href="/syllabus/bt101co/precedence-associativity/">Next: 3.2 Operator Precedence and Associativity →</a>

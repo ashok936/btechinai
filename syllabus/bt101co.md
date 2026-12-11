@@ -27,6 +27,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/installing-python/#2-the-cli-command-line-interface">1.4 Running Python</a></li>
       <li><a href="/syllabus/bt101co/documentation/">1.5 Python Documentation</a></li>
       <li><a href="/syllabus/bt101co/comparing-python/">1.6 Comparing Python</a></li>
+      <li><a href="/syllabus/bt101co/unit1-review/">Unit 1 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
     {% include quiz-button.html quiz_id="unit1_python" %}
   </div>
@@ -42,6 +43,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/input-function/">2.6 The input() function</a></li>
       <li><a href="/syllabus/bt101co/print-function/">2.7 print() function</a></li>
       <li><a href="/syllabus/bt101co/eval-function/">2.8 The eval() function</a></li>
+      <li><a href="/syllabus/bt101co/unit2-review/">Unit 2 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
     {% include quiz-button.html quiz_id="unit2_python" %}
   </div>
@@ -53,6 +55,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/precedence-associativity/">3.2 Operator Precedence and Associativity</a></li>
       <li><a href="/syllabus/bt101co/bitwise-operator/">3.3 Bitwise Operator</a></li>
       <li><a href="/syllabus/bt101co/compound-assignment/">3.4 Compound Assignment, Boolean, and Relational Operators</a></li>
+      <li><a href="/syllabus/bt101co/unit3-review/">Unit 3 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
     {% include quiz-button.html quiz_id="unit3_python" %}
   </div>
@@ -63,6 +66,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/decision-making/">4.1 Decision making: if-else, if-elif-else</a></li>
       <li><a href="/syllabus/bt101co/loop-control/">4.2 Loop Control: while loop, for loop</a></li>
       <li><a href="/syllabus/bt101co/extra-control/">4.3 Control Statements: continue, assert, pass, return</a></li>
+      <li><a href="/syllabus/bt101co/unit4-review/">Unit 4 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
     {% include quiz-button.html quiz_id="unit4_python" %}
   </div>
@@ -80,6 +84,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/accessing-lists/">5.8 Accessing the elements of a List</a></li>
       <li><a href="/syllabus/bt101co/list-slicing/">5.9 List Slicing</a></li>
       <li><a href="/syllabus/bt101co/list-functions/">5.10 Python in-built functions for Lists</a></li>
+      <li><a href="/syllabus/bt101co/unit5-review/">Unit 5 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
     {% include quiz-button.html quiz_id="unit5_python" %}
   </div>
@@ -94,7 +99,7 @@ nav_exclude: true
       <li><a href="/syllabus/bt101co/zip-functions/">6.5 Zip() and Inverse Zip(*) functions</a></li>
       <li><a href="/syllabus/bt101co/sets/">6.6 Sets, Python Set Class, Set Operations</a></li>
       <li><a href="/syllabus/bt101co/dictionaries/">6.7 Dictionaries: Creating, Comparing, Methods, Traversing, Nested Dictionaries</a></li>
-      <li><a href="/syllabus/bt101co/unit6-review/">Unit 6 Review: Summary, Practice and Exam Questions</a></li>
+      <li><a href="/syllabus/bt101co/unit6-review/">Unit 6 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
     {% include quiz-button.html quiz_id="unit6_python" %}
   </div>
@@ -107,6 +112,7 @@ nav_exclude: true
       <li>7.3 Reading numbers from a file</li>
       <li>7.4 appending data</li>
       <li>7.5 seek() function</li>
+      <li><a href="/syllabus/bt101co/unit7-review/">Unit 7 Review: Summary, Key Terms and Exam Questions</a></li>
     </ul>
   </div>
 </div>

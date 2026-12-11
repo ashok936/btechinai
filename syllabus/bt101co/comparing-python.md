@@ -97,7 +97,7 @@ permalink: /syllabus/bt101co/comparing-python/
       <a href="/syllabus/bt101co/documentation/">← Previous: 1.5 Python Documentation</a>
     </div>
     <div class="next-topic">
-       <a href="/syllabus/bt101co/character-set/">Next: 2.1 Character Set →</a>
+      <a href="/syllabus/bt101co/unit1-review/">Next: Unit 1 Review: Summary, Key Terms and Exam Questions →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

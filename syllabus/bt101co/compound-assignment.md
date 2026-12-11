@@ -135,7 +135,7 @@ print(60 <= marks < 80)   # True  same as 60 <= marks and marks < 80</code></pre
       <a href="/syllabus/bt101co/bitwise-operator/">← Previous: 3.3 Bitwise Operator</a>
     </div>
     <div class="next-topic">
-       <a href="/syllabus/bt101co/decision-making/">Next: 4.1 Decision Making →</a>
+      <a href="/syllabus/bt101co/unit3-review/">Next: Unit 3 Review: Summary, Key Terms and Exam Questions →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

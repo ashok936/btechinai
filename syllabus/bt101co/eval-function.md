@@ -119,7 +119,7 @@ print("The sum is:", sum(user_list))</code></pre>
       <a href="/syllabus/bt101co/print-function/">← Previous: 2.7 The print() Function</a>
     </div>
     <div class="next-topic">
-       <a href="/syllabus/bt101co/arithmetic-operators/">Next: 3.1 Arithmetic Operators →</a>
+      <a href="/syllabus/bt101co/unit2-review/">Next: Unit 2 Review: Summary, Key Terms and Exam Questions →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

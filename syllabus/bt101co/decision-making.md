@@ -155,7 +155,7 @@ print("Even" if n % 2 == 0 else "Odd")   # Odd</code></pre>
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">
-      <a href="/syllabus/bt101co/compound-assignment/">← Previous: 3.4 Compound Assignment, Boolean, and Relational Operators</a>
+      <a href="/syllabus/bt101co/unit3-review/">← Previous: Unit 3 Review: Summary, Key Terms and Exam Questions</a>
     </div>
     <div class="next-topic">
        <a href="/syllabus/bt101co/loop-control/">Next: 4.2 Loop Control →</a>

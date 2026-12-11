@@ -89,7 +89,7 @@ print(lo, hi)   # 1 9</code></pre>
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">
-      <a href="/syllabus/bt101co/list-functions/">← Previous: 5.10 Python in-built functions for Lists</a>
+      <a href="/syllabus/bt101co/unit5-review/">← Previous: Unit 5 Review: Summary, Key Terms and Exam Questions</a>
     </div>
     <div class="next-topic">
       <a href="/syllabus/bt101co/tuple-functions/">Next: 6.2 tuple() Function and Built-in Functions for Tuples →</a>

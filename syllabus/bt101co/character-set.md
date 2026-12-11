@@ -74,7 +74,7 @@ permalink: /syllabus/bt101co/character-set/
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">
-      <a href="/syllabus/bt101co/comparing-python/">← Previous: 1.6 Comparing Python</a>
+      <a href="/syllabus/bt101co/unit1-review/">← Previous: Unit 1 Review: Summary, Key Terms and Exam Questions</a>
     </div>
     <div class="next-topic">
        <a href="/syllabus/bt101co/core-data-types/">Next: 2.2 Core Data Types →</a>

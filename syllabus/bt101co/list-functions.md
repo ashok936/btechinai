@@ -137,7 +137,7 @@ print(f"Occurrences: {count}") # Output: 3</code></pre>
       <a href="/syllabus/bt101co/list-slicing/">← Previous: 5.9 List Slicing</a>
     </div>
     <div class="next-topic">
-       <a href="/syllabus/bt101co/creating-tuples/">Next: 6.1 Creating Tuples →</a>
+      <a href="/syllabus/bt101co/unit5-review/">Next: Unit 5 Review: Summary, Key Terms and Exam Questions →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

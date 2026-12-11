@@ -155,7 +155,7 @@ students[103] = {"name": "Hari", "program": "BE Biomedical",
       <a href="/syllabus/bt101co/sets/">← Previous: 6.6 Sets, Python Set Class, Set Operations</a>
     </div>
     <div class="next-topic">
-      <a href="/syllabus/bt101co/unit6-review/">Next: Unit 6 Review: Summary, Practice and Assessment →</a>
+      <a href="/syllabus/bt101co/unit6-review/">Next: Unit 6 Review: Summary, Key Terms and Exam Questions →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

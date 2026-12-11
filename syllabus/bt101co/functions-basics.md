@@ -117,7 +117,7 @@ print(result) # Output: 20</code></pre>
 <div class="syllabus-section" style="margin-top: 50px;">
   <div class="topic-navigation">
     <div class="prev-topic">
-      <a href="/syllabus/bt101co/extra-control/">← Previous: 4.3 Control Statements</a>
+      <a href="/syllabus/bt101co/unit4-review/">← Previous: Unit 4 Review: Summary, Key Terms and Exam Questions</a>
     </div>
     <div class="next-topic">
        <a href="/syllabus/bt101co/use-of-functions/">Next: 5.2 Use of a Function →</a>
