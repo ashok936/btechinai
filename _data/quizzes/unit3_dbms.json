@@ -1,0 +1,525 @@
+{
+  "title": "Unit 3: Relational Model & Relational Algebra Practice",
+  "questions": [
+    {
+      "type": "simple",
+      "text": "Mathematically, a relation r over domains D1, D2, ..., Dn is a subset of what?",
+      "options": [
+        "Their union D1 U D2 U ... U Dn",
+        "Their Cartesian product D1 x D2 x ... x Dn",
+        "Their intersection",
+        "Their set difference"
+      ],
+      "correct_option": 1,
+      "hint": "Every possible tuple combination forms the universe; r holds the valid ones.",
+      "reasoning": "Formally, r is a subset of the Cartesian product D1 x D2 x ... x Dn."
+    },
+    {
+      "type": "simple",
+      "text": "Which relational integrity constraint states that no primary key attribute may be NULL?",
+      "options": [
+        "Domain constraint",
+        "Entity integrity constraint",
+        "Referential integrity constraint",
+        "Union compatibility"
+      ],
+      "correct_option": 1,
+      "hint": "Every entity must be uniquely identifiable.",
+      "reasoning": "Entity integrity forbids NULL values in any attribute belonging to a primary key."
+    },
+    {
+      "type": "simple",
+      "text": "Which constraint ensures a foreign key value must match a primary key in the referenced table (or be NULL)?",
+      "options": [
+        "Entity integrity",
+        "Domain constraint",
+        "Referential integrity",
+        "Closure property"
+      ],
+      "correct_option": 2,
+      "hint": "Prevents dangling references like dept_id = 'XX'.",
+      "reasoning": "Referential integrity guarantees every non-NULL foreign key points to an existing parent tuple."
+    },
+    {
+      "type": "simple",
+      "text": "What does the Selection operator (&sigma;) do in relational algebra?",
+      "options": [
+        "Picks specific columns (vertical slice)",
+        "Filters rows satisfying a predicate (horizontal filter)",
+        "Renames a table",
+        "Combines two tables side by side"
+      ],
+      "correct_option": 1,
+      "hint": "Corresponds to the SQL WHERE clause.",
+      "reasoning": "Selection (&sigma;_P(r)) returns only the tuples of r that satisfy condition P."
+    },
+    {
+      "type": "simple",
+      "text": "What does the Projection operator (&pi;) do in relational algebra?",
+      "options": [
+        "Filters rows by a condition",
+        "Selects specific columns and removes duplicate rows",
+        "Deletes rows from a table",
+        "Joins two tables"
+      ],
+      "correct_option": 1,
+      "hint": "Corresponds to SELECT DISTINCT in SQL.",
+      "reasoning": "Projection (&pi;) slices out chosen columns and eliminates duplicate tuples under set semantics."
+    },
+    {
+      "type": "simple",
+      "text": "Which symbol denotes the Rename operator in relational algebra?",
+      "options": [
+        "&sigma; (sigma)",
+        "&pi; (pi)",
+        "&rho; (rho)",
+        "&gamma; (gamma)"
+      ],
+      "correct_option": 2,
+      "hint": "Greek letter r.",
+      "reasoning": "&rho; (rho) renames a relation or its attributes, useful for self-joins."
+    },
+    {
+      "type": "simple",
+      "text": "Which SQL keyword corresponds to Set Difference (r - s)?",
+      "options": [
+        "UNION",
+        "INTERSECT",
+        "EXCEPT",
+        "CROSS JOIN"
+      ],
+      "correct_option": 2,
+      "hint": "In Oracle it is called MINUS; in standard SQL / PostgreSQL it is...",
+      "reasoning": "EXCEPT returns rows in the first query that do not appear in the second."
+    },
+    {
+      "type": "simple",
+      "text": "If relation r has 4 rows and relation s has 5 rows, how many rows are in r &times; s (Cartesian product)?",
+      "options": [
+        "9",
+        "20",
+        "4",
+        "5"
+      ],
+      "correct_option": 1,
+      "hint": "Every row of r is paired with every row of s.",
+      "reasoning": "The cardinality of r x s is |r| * |s| = 4 * 5 = 20 rows."
+    },
+    {
+      "type": "simple",
+      "text": "What is the property that the output of every relational algebra operator is itself a relation called?",
+      "options": [
+        "Atomicity",
+        "Closure",
+        "Serializability",
+        "Normalization"
+      ],
+      "correct_option": 1,
+      "hint": "It lets you nest operators like &pi;(&sigma;(r)).",
+      "reasoning": "Closure means relational algebra expressions always yield relations, enabling arbitrary composition."
+    },
+    {
+      "type": "simple",
+      "text": "Is relational algebra procedural or declarative?",
+      "options": [
+        "Procedural",
+        "Declarative",
+        "Object-oriented",
+        "Markup"
+      ],
+      "correct_option": 0,
+      "hint": "You specify the exact sequence of operations.",
+      "reasoning": "Relational algebra is procedural (how to compute the result), whereas relational calculus and SQL are declarative."
+    },
+    {
+      "type": "simple",
+      "text": "Which operator combines rows from two tables that have equal values on all common attribute names?",
+      "options": [
+        "Cartesian product",
+        "Natural join",
+        "Set difference",
+        "Projection"
+      ],
+      "correct_option": 1,
+      "hint": "Written with the bowtie symbol.",
+      "reasoning": "Natural join matches tuples on all shared column names and keeps only one copy of each shared column."
+    },
+    {
+      "type": "simple",
+      "text": "Which operator is used to answer 'for ALL' queries (e.g. students enrolled in ALL core courses)?",
+      "options": [
+        "Selection",
+        "Division (&divide;)",
+        "Union (&cup;)",
+        "Rename (&rho;)"
+      ],
+      "correct_option": 1,
+      "hint": "Inverse of Cartesian product.",
+      "reasoning": "Division (r / s) finds values in r that are paired with every tuple in s."
+    },
+    {
+      "type": "simple",
+      "text": "In a Left Outer Join (r ⟕ s), what happens to a row of r that has no matching row in s?",
+      "options": [
+        "It is dropped from the result",
+        "It is kept in the result with NULLs in s's columns",
+        "It causes a runtime error",
+        "It is duplicated"
+      ],
+      "correct_option": 1,
+      "hint": "Outer joins preserve unmatched rows.",
+      "reasoning": "A left outer join retains every row from the left relation r, padding missing columns from s with NULL."
+    },
+    {
+      "type": "simple",
+      "text": "In SQL three-valued logic, what does NULL = NULL evaluate to?",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "UNKNOWN",
+        "0"
+      ],
+      "correct_option": 2,
+      "hint": "Use IS NULL instead of = NULL.",
+      "reasoning": "Comparing anything with NULL yields UNKNOWN; WHERE keeps only rows evaluating to TRUE."
+    },
+    {
+      "type": "simple",
+      "text": "How is deletion expressed in relational algebra?",
+      "options": [
+        "r &larr; r &cup; E",
+        "r &larr; r &minus; E",
+        "r &larr; r &times; E",
+        "r &larr; r &divide; E"
+      ],
+      "correct_option": 1,
+      "hint": "Subtract the tuples to remove.",
+      "reasoning": "Deletion replaces relation r with r - E using the assignment operator."
+    },
+    {
+      "type": "simple",
+      "text": "How is insertion expressed in relational algebra?",
+      "options": [
+        "r &larr; r &cup; E",
+        "r &larr; r &minus; E",
+        "r &larr; r &cap; E",
+        "r &larr; &sigma;(r)"
+      ],
+      "correct_option": 0,
+      "hint": "Add new tuples via set union.",
+      "reasoning": "Insertion adds tuples E into r via r <- r U E."
+    },
+    {
+      "type": "simple",
+      "text": "Which of the following is NOT one of the six fundamental (primitive) relational algebra operators?",
+      "options": [
+        "Selection (&sigma;)",
+        "Projection (&pi;)",
+        "Set Difference (&minus;)",
+        "Natural Join (⋈)"
+      ],
+      "correct_option": 3,
+      "hint": "Natural join can be built from &pi;, &sigma; and &times;.",
+      "reasoning": "The six fundamental operators are &sigma;, &pi;, &rho;, &cup;, &minus;, and &times;. Natural join is a derived operator."
+    },
+    {
+      "type": "simple",
+      "text": "What does ON DELETE CASCADE do when a parent row is deleted?",
+      "options": [
+        "Blocks the deletion",
+        "Automatically deletes all referencing child rows",
+        "Sets the child foreign key to 0",
+        "Drops the entire child table"
+      ],
+      "correct_option": 1,
+      "hint": "Commonly used for weak entities like ORDER_ITEM.",
+      "reasoning": "ON DELETE CASCADE propagates deletion from parent to all referencing child rows."
+    },
+    {
+      "type": "simple",
+      "text": "Which extended relational algebra operator computes aggregates like AVG(marks) per department?",
+      "options": [
+        "Grouping &amp; Aggregation (𝒢)",
+        "Rename (&rho;)",
+        "Cartesian product (&times;)",
+        "Set difference (&minus;)"
+      ],
+      "correct_option": 0,
+      "hint": "Corresponds to SQL GROUP BY.",
+      "reasoning": "The script-G aggregation operator groups tuples and applies aggregate functions (sum, avg, count, min, max)."
+    },
+    {
+      "type": "simple",
+      "text": "In relational algebra, can you delete a single attribute value from a tuple?",
+      "options": [
+        "Yes, with r &larr; r - A",
+        "No, deletion removes whole tuples; changing one field requires an update",
+        "Only if it is a primary key",
+        "Only with Cartesian product"
+      ],
+      "correct_option": 1,
+      "hint": "Relations are sets of complete tuples.",
+      "reasoning": "Deletion operates only on whole tuples; clearing a single column value is an update to NULL."
+    },
+    {
+      "type": "moderate",
+      "text": "Which two conditions are required for two relations r and s to be union-compatible?",
+      "options": [
+        "Same number of rows and same primary key",
+        "Same degree (number of attributes) and compatible domains for corresponding attributes",
+        "Same table name and same indexes",
+        "Both must have zero NULL values"
+      ],
+      "correct_option": 1,
+      "hint": "Applies to &cup;, &minus; and &cap;.",
+      "reasoning": "Union compatibility requires identical arity (degree) and compatible domains at each column position."
+    },
+    {
+      "type": "moderate",
+      "text": "How is Set Intersection (r &cap; s) expressed using only fundamental operators?",
+      "options": [
+        "r &cup; s",
+        "r &minus; (r &minus; s)",
+        "(r &minus; s) &cup; (s &minus; r)",
+        "r &times; s"
+      ],
+      "correct_option": 1,
+      "hint": "Remove from r everything that is NOT in s.",
+      "reasoning": "r - s is what is only in r; subtracting that from r leaves exactly the tuples in both r and s."
+    },
+    {
+      "type": "moderate",
+      "text": "If r has degree 3 and s has degree 4 with NO common attribute names, what is the degree of r &bowtie; s (natural join)?",
+      "options": [
+        "0",
+        "3",
+        "7 (same as r &times; s)",
+        "12"
+      ],
+      "correct_option": 2,
+      "hint": "When there are no shared column names, every row matches every row.",
+      "reasoning": "With no common attributes, natural join reduces to Cartesian product, having degree 3 + 4 = 7."
+    },
+    {
+      "type": "moderate",
+      "text": "What is the difference between a Theta Join (&bowtie;_&theta;) and an Equijoin?",
+      "options": [
+        "Theta join allows any comparison (&lt;, &gt;, =, &ne;); an equijoin is a theta join using only equality (=)",
+        "Equijoin drops duplicate columns automatically while natural join does not",
+        "Theta join only works on one table",
+        "There is no difference"
+      ],
+      "correct_option": 0,
+      "hint": "Equi = equality.",
+      "reasoning": "An equijoin is a special case of theta join where the join condition contains only equality comparisons."
+    },
+    {
+      "type": "moderate",
+      "text": "In SQL three-valued logic, what do (FALSE AND UNKNOWN) and (TRUE OR UNKNOWN) evaluate to?",
+      "options": [
+        "UNKNOWN and UNKNOWN",
+        "FALSE and TRUE",
+        "TRUE and FALSE",
+        "FALSE and UNKNOWN"
+      ],
+      "correct_option": 1,
+      "hint": "FALSE dominates AND; TRUE dominates OR.",
+      "reasoning": "FALSE AND anything is FALSE; TRUE OR anything is TRUE, even when the other operand is UNKNOWN."
+    },
+    {
+      "type": "moderate",
+      "text": "Why do real SQL engines like PostgreSQL return multisets (bags) rather than pure mathematical sets by default?",
+      "options": [
+        "SQL cannot remove duplicates",
+        "Duplicate elimination requires sorting or hashing, which is expensive unless explicitly requested with DISTINCT",
+        "Primary keys allow duplicates in SQL",
+        "Relational algebra forbids DISTINCT"
+      ],
+      "correct_option": 1,
+      "hint": "Think about query performance.",
+      "reasoning": "Eliminating duplicates costs CPU/memory, so SQL leaves duplicates unless the user specifies SELECT DISTINCT."
+    },
+    {
+      "type": "moderate",
+      "text": "Which relational algebra expression finds roll numbers of students who are NOT enrolled in any course?",
+      "options": [
+        "&pi;_roll_no(STUDENT) &cup; &pi;_roll_no(ENROLLS)",
+        "&pi;_roll_no(STUDENT) &minus; &pi;_roll_no(ENROLLS)",
+        "&pi;_roll_no(STUDENT) &cap; &pi;_roll_no(ENROLLS)",
+        "STUDENT &bowtie; ENROLLS"
+      ],
+      "correct_option": 1,
+      "hint": "All students minus enrolled students.",
+      "reasoning": "Subtracting the set of enrolled roll numbers from all student roll numbers leaves those with zero enrolments."
+    },
+    {
+      "type": "moderate",
+      "text": "When updating ONLY AI students' marks by +5 in relational algebra, why must we union with &sigma;_(dept_id &ne; 'AI')(STUDENT)?",
+      "options": [
+        "Otherwise the non-AI students would be lost when assigning back to STUDENT",
+        "Because projection cannot add numbers",
+        "Because union removes AI students",
+        "It is optional"
+      ],
+      "correct_option": 0,
+      "hint": "Assignment (&larr;) replaces the entire relation.",
+      "reasoning": "Since r <- E replaces all of r, omitting the unchanged rows (&sigma;_(not P)(r)) would delete them."
+    },
+    {
+      "type": "moderate",
+      "text": "Which ON DELETE policy is most appropriate for a weak entity such as ORDER_ITEM referencing ORDER?",
+      "options": [
+        "ON DELETE SET NULL",
+        "ON DELETE CASCADE",
+        "No foreign key",
+        "ON DELETE RESTRICT only"
+      ],
+      "correct_option": 1,
+      "hint": "A weak entity cannot exist without its owner.",
+      "reasoning": "Weak entities have existence dependency on their owner, so deleting an ORDER should cascade to its ORDER_ITEMs."
+    },
+    {
+      "type": "moderate",
+      "text": "Which Docker command starts a local PostgreSQL container listening on port 5432?",
+      "options": [
+        "docker build postgres:5432",
+        "docker run --name niet-pg -e POSTGRES_PASSWORD=secret -p 5432:5432 -d postgres",
+        "docker pull -p 5432 postgres",
+        "docker start --sql postgres"
+      ],
+      "correct_option": 1,
+      "hint": "Needs -e POSTGRES_PASSWORD and -p host:container port mapping.",
+      "reasoning": "docker run with -e POSTGRES_PASSWORD and -p 5432:5432 starts a detached PostgreSQL instance reachable from DBeaver on localhost:5432."
+    },
+    {
+      "type": "difficult",
+      "text": "How is Division r(A, B) &divide; s(B) expressed using only fundamental relational algebra operators?",
+      "options": [
+        "&pi;_A(r) &minus; &pi;_A((&pi;_A(r) &times; s) &minus; r)",
+        "&pi;_A(r) &cup; (&pi;_A(r) &times; s)",
+        "&pi;_A(r &bowtie; s)",
+        "(&pi;_A(r) &times; s) &minus; r"
+      ],
+      "correct_option": 0,
+      "hint": "All A's minus those A's that are missing at least one pair from (all A's x s).",
+      "reasoning": "(&pi;_A(r) x s) - r finds missing (A, B) pairs; projecting A gives disqualified A's; subtracting them from &pi;_A(r) leaves A's paired with ALL B's in s."
+    },
+    {
+      "type": "difficult",
+      "text": "Why does a query optimiser push Selection (&sigma;) below Natural Join (&bowtie;) in a query tree?",
+      "options": [
+        "It changes the final answer to include NULLs",
+        "It shrinks the intermediate relation size before the expensive join, drastically reducing I/O and CPU work",
+        "Natural join cannot run before selection",
+        "It eliminates the need for primary keys"
+      ],
+      "correct_option": 1,
+      "hint": "Compare joining 5,000 rows vs joining 200 filtered rows.",
+      "reasoning": "Selection pushdown produces the exact same result while minimising intermediate tuple counts entering the join."
+    },
+    {
+      "type": "difficult",
+      "text": "What does a Semi-Join (r ⋉ s) return?",
+      "options": [
+        "All columns of r and s for matching rows",
+        "Only the tuples of r (with r's columns only) that have at least one matching tuple in s",
+        "Only unmatched rows of r",
+        "The Cartesian product divided by 2"
+      ],
+      "correct_option": 1,
+      "hint": "Equivalent to &pi;_(cols of r)(r &bowtie; s).",
+      "reasoning": "Semi-join filters r by existence of a match in s without attaching s's attributes, saving bandwidth in distributed DBMSs."
+    },
+    {
+      "type": "difficult",
+      "text": "Why is a view defined with GROUP BY or AVG() generally NOT updatable?",
+      "options": [
+        "Views are always read-only in SQL",
+        "An update to an aggregate value cannot be unambiguously translated back into changes on individual base rows",
+        "GROUP BY deletes the base table",
+        "PostgreSQL does not support views"
+      ],
+      "correct_option": 1,
+      "hint": "If AVG(marks) changes from 75 to 80, which student's marks changed?",
+      "reasoning": "Aggregate views lose one-to-one correspondence with base tuples, so updates cannot be mapped uniquely back to base rows."
+    },
+    {
+      "type": "difficult",
+      "text": "What does it mean for a query language to be 'relationally complete'?",
+      "options": [
+        "It supports object-oriented inheritance",
+        "It is at least as expressive as basic relational algebra (or safe relational calculus)",
+        "It can store unstructured video files",
+        "It runs in O(1) time"
+      ],
+      "correct_option": 1,
+      "hint": "Codd's benchmark for query language expressive power.",
+      "reasoning": "A language is relationally complete if it can express every query expressible in basic relational algebra."
+    },
+    {
+      "type": "difficult",
+      "text": "Suppose ENROLLS(roll_no, course) has {(AI-01, C1), (AI-01, C2), (AI-02, C1)} and CORE(course) has {(C1), (C2)}. What is ENROLLS &divide; CORE?",
+      "options": [
+        "{(AI-01), (AI-02)}",
+        "{(AI-01)}",
+        "{(AI-02)}",
+        "Empty set"
+      ],
+      "correct_option": 1,
+      "hint": "Who took BOTH C1 and C2?",
+      "reasoning": "AI-01 is paired with both C1 and C2; AI-02 is missing C2, so only {(AI-01)} is returned."
+    },
+    {
+      "type": "difficult",
+      "text": "If relation r(A, B) has 5 rows and s(B, C) has 6 rows where B is a primary key of s and a NOT NULL foreign key in r, how many rows does r &bowtie; s return?",
+      "options": [
+        "30",
+        "6",
+        "5",
+        "0"
+      ],
+      "correct_option": 2,
+      "hint": "Each row in r matches exactly ONE row in s.",
+      "reasoning": "Because r.B is a NOT NULL FK referencing s.B (PK), every one of the 5 rows in r matches exactly 1 row in s, giving 5 rows."
+    },
+    {
+      "type": "difficult",
+      "text": "Why is &sigma;_P(r &cup; s) &equiv; &sigma;_P(r) &cup; &sigma;_P(s) always true, whereas &pi;_L(r &minus; s) &equiv; &pi;_L(r) &minus; &pi;_L(s) is NOT always true?",
+      "options": [
+        "Because projection can collapse distinct tuples into the same projected value, causing false cancellations in set difference",
+        "Because selection cannot work on unions",
+        "Because union is not commutative",
+        "Because projection increases cardinality"
+      ],
+      "correct_option": 0,
+      "hint": "Try r = {(1, 'a')}, s = {(1, 'b')} and project onto the first column.",
+      "reasoning": "With r={(1,'a')} and s={(1,'b')}, &pi;_1(r-s) = {(1)}, but &pi;_1(r)-&pi;_1(s) = {(1)}-{(1)} = empty!"
+    },
+    {
+      "type": "difficult",
+      "text": "In PostgreSQL, if you accidentally run UPDATE student SET marks = 0; without a WHERE clause inside a BEGIN block, how do you undo it?",
+      "options": [
+        "Run UNDO;",
+        "Run ROLLBACK;",
+        "Run TRUNCATE student;",
+        "It cannot be undone"
+      ],
+      "correct_option": 1,
+      "hint": "A TCL command from Unit 2 & 3.",
+      "reasoning": "ROLLBACK aborts the open transaction and restores the database to its state before BEGIN."
+    },
+    {
+      "type": "difficult",
+      "text": "Which relational algebra expression finds the name of the supervisor of 'Sita' in EMPLOYEE(emp_id, name, supervisor_id)?",
+      "options": [
+        "&pi;_(s.name)(&sigma;_(e.name='Sita' &and; e.supervisor_id = s.emp_id)(&rho;_e(EMPLOYEE) &times; &rho;_s(EMPLOYEE)))",
+        "&sigma;_(name='Sita')(EMPLOYEE)",
+        "EMPLOYEE &bowtie; EMPLOYEE",
+        "&pi;_(name)(EMPLOYEE) &minus; &sigma;_(name='Sita')(EMPLOYEE)"
+      ],
+      "correct_option": 0,
+      "hint": "A self-join requires renaming (&rho;) the table into two aliases.",
+      "reasoning": "Renaming EMPLOYEE as e (employee) and s (supervisor) lets you join e.supervisor_id = s.emp_id and project s.name."
+    }
+  ]
+}

@@ -216,6 +216,34 @@ permalink: /syllabus/bt201co/unit2-review/
 </div>
 
 <div class="syllabus-section">
+  <h2>Basic Lab Tasks (Tables, Keys &amp; Data Dictionary)</h2>
+  <div class="unit">
+    <p><em>Keep it simple — real query labs start in Unit 4. Here you translate a tiny piece of Unit 2's ER design into real PostgreSQL tables and watch keys enforce rules.</em></p>
+    <ol>
+      <li><strong>Create simple tables with Primary Keys and Foreign Keys:</strong>
+        <pre><code class="language-sql">CREATE TABLE department (
+    dept_id   VARCHAR(5) PRIMARY KEY,
+    dept_name VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE student (
+    roll_no VARCHAR(10) PRIMARY KEY,
+    name    VARCHAR(60) NOT NULL,
+    email   VARCHAR(60) UNIQUE,
+    dept_id VARCHAR(5) REFERENCES department(dept_id)
+);</code></pre>
+      </li>
+      <li><strong>Inspect the Active Data Dictionary:</strong> Run <code>\d student</code> in <code>psql</code> (or open the <em>Properties / ER Diagram</em> tab in DBeaver) and also query the catalog:
+        <pre><code class="language-sql">SELECT column_name, data_type, is_nullable
+FROM information_schema.columns
+WHERE table_name = 'student';</code></pre>
+      </li>
+      <li><strong>Test Key &amp; Foreign Key Protection:</strong> Insert one department (<code>'AI', 'BTech AI'</code>) and one student referencing <code>'AI'</code>. Then try inserting a student with <code>dept_id = 'XX'</code> and a duplicate <code>roll_no</code> to observe PostgreSQL rejecting bad data.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="syllabus-section">
   <h2>Ten Points to Remember &amp; Exam Practice (PU Pattern)</h2>
   <div class="unit">
     <ol>
@@ -259,7 +287,7 @@ permalink: /syllabus/bt201co/unit2-review/
       <a href="/syllabus/bt201co/er-diagram-and-mapping/">← Previous: 2.6 E-R Diagram and ER-to-Relational Mapping</a>
     </div>
     <div class="next-topic">
-      <a href="/syllabus/bt201co/">Next: Back to Syllabus →</a>
+      <a href="/syllabus/bt201co/introduction-to-relational-databases/">Next: 3.1 Introduction to Relational Databases →</a>
     </div>
   </div>
   <div style="text-align: center; margin-top: 30px;">

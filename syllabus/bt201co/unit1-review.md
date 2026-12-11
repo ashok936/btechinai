@@ -91,6 +91,37 @@ permalink: /syllabus/bt201co/unit1-review/
 </div>
 
 <div class="syllabus-section">
+  <h2>Basic Lab Tasks (Environment Setup — Gentle Start)</h2>
+  <div class="unit">
+    <p><em>Full SQL labs begin from Unit 4. In Unit 1, focus only on getting your PostgreSQL + DBeaver environment running and seeing a real DBMS in action.</em></p>
+    <ol>
+      <li><strong>Option A — Native Installation (PostgreSQL &amp; DBeaver):</strong>
+        <ul>
+          <li>Install <strong>PostgreSQL</strong> (remember the <code>postgres</code> superuser password you set during installation) and <strong>DBeaver Community Edition</strong>.</li>
+          <li>Open DBeaver &rarr; <em>New Database Connection</em> &rarr; select <strong>PostgreSQL</strong> &rarr; connect to <code>localhost:5432</code> with username <code>postgres</code> and your password.</li>
+        </ul>
+      </li>
+      <li><strong>Option B — Installation via Docker (Recommended for a clean setup):</strong>
+        <pre><code class="language-bash"># Pull and start PostgreSQL 16 in a container on port 5432
+docker run --name niet-pg \
+  -e POSTGRES_PASSWORD=nietpass \
+  -e POSTGRES_DB=niet_db \
+  -p 5432:5432 \
+  -d postgres:16
+
+# Verify the container is running
+docker ps
+
+# Open an interactive psql shell inside the container (optional)
+docker exec -it niet-pg psql -U postgres -d niet_db</code></pre>
+        <p>Then connect <strong>DBeaver</strong> to <code>localhost</code>, port <code>5432</code>, database <code>niet_db</code>, user <code>postgres</code>, password <code>nietpass</code>.</p>
+      </li>
+      <li><strong>First Sanity Check:</strong> Run <code>SELECT version();</code> in DBeaver's SQL Editor (or <code>\l</code> in <code>psql</code>) to confirm your DBMS is alive and list existing databases.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="syllabus-section">
   <h2>Reading Map</h2>
   <div class="unit">
     <table class="exam-table">

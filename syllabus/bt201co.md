@@ -45,10 +45,12 @@ nav_exclude: true
   <div class="unit">
     <h3>Unit 3: Relational Model <span class="unit-hours">[4 Hrs]</span></h3>
     <ul>
-      <li>3.1 Introduction to relational databases</li>
-      <li>3.2 Relational algebra</li>
-      <li>3.3 Modification of database</li>
+      <li><a href="/syllabus/bt201co/introduction-to-relational-databases/">3.1 Introduction to relational databases</a></li>
+      <li><a href="/syllabus/bt201co/relational-algebra/">3.2 Relational algebra</a></li>
+      <li><a href="/syllabus/bt201co/modification-of-database/">3.3 Modification of database</a></li>
+      <li><a href="/syllabus/bt201co/unit3-review/">Unit 3 Review: Worked Queries, Lab Tasks and Exam Questions</a></li>
     </ul>
+    {% include quiz-button.html quiz_id="unit3_dbms" %}
   </div>
 
   <div class="unit">
